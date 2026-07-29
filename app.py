@@ -360,9 +360,9 @@ projects = [
     },
     {
         "t_en": "BOLAB Ledger", "t_cn": "BOLAB 智能账本", "t_th": "สมุดบัญชีอัจฉริยะ BOLAB",
-        "desc_en": "Smart, lightweight, multi-dimensional web accounting platform. Features personal, shop, and family shared modes, multi-currency support (THB, CNY, USD), Chart.js analytics, and Firebase cloud sync.",
-        "desc_cn": "高效美观的多维度多币种记账平台。支持个人账本、实用小店与家庭共享模式，提供 THB/CNY/USD 汇率核算、Chart.js 可视化报表与 Firebase 云端同步。",
-        "desc_th": "แพลตฟอร์มบันทึกรายรับ-รายจ่ายอัจฉริยะแบบมิติหลากหลาย รองรับโหมดส่วนตัว ร้านค้า และครอบครัว พร้อมคำนวณหลายสกุลเงิน (THB, CNY, USD) และกราฟวิเคราะห์ Chart.js",
+        "desc_en": "Smart, lightweight, multi-dimensional web accounting platform. Features personal, shop, and shared modes, multi-currency support (THB, CNY, USD), Chart.js analytics, and Firebase cloud sync.",
+        "desc_cn": "高效美观的多维度多币种记账平台。支持个人账本、实用小店与共享模式，提供 THB/CNY/USD 汇率核算、Chart.js 可视化报表与 Firebase 云端同步。",
+        "desc_th": "แพลตฟอร์มบันทึกรายรับ-รายจ่ายอัจฉริยะแบบมิติหลากหลาย รองรับโหมดส่วนตัว ร้านค้า และโหมดแบ่งปัน (Shared) พร้อมคำนวณหลายสกุลเงิน (THB, CNY, USD) และกราฟวิเคราะห์ Chart.js",
         "url": "#", "is_local": True,
         "icon": "📒", "color": "#00b894", "bg": "#E8F8F5"
     },

@@ -359,6 +359,14 @@ projects = [
         "icon": "👨‍🍳", "color": "#6c5ce7", "bg": "#F5F3FF"
     },
     {
+        "t_en": "BOLAB Ledger", "t_cn": "BOLAB 智能账本", "t_th": "สมุดบัญชีอัจฉริยะ BOLAB",
+        "desc_en": "Smart, lightweight, multi-dimensional web accounting platform. Features personal, shop, and family shared modes, multi-currency support (THB, CNY, USD), Chart.js analytics, and Firebase cloud sync.",
+        "desc_cn": "高效美观的多维度多币种记账平台。支持个人账本、实用小店与家庭共享模式，提供 THB/CNY/USD 汇率核算、Chart.js 可视化报表与 Firebase 云端同步。",
+        "desc_th": "แพลตฟอร์มบันทึกรายรับ-รายจ่ายอัจฉริยะแบบมิติหลากหลาย รองรับโหมดส่วนตัว ร้านค้า และครอบครัว พร้อมคำนวณหลายสกุลเงิน (THB, CNY, USD) และกราฟวิเคราะห์ Chart.js",
+        "url": "#", "is_local": True,
+        "icon": "📒", "color": "#00b894", "bg": "#E8F8F5"
+    },
+    {
         "t_en": "Thai Gold", "t_cn": "泰国黄金 (私有)", "t_th": "ทองคำไทย",
         "desc_en": "Professional monitoring of Thai gold market and FOREX rates. [Private Only]",
         "desc_cn": "实时监控泰国金价与汇率。该项目目前仅提供私有化部署测试。",

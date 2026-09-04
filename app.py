@@ -359,6 +359,14 @@ projects = [
         "icon": "👨‍🍳", "color": "#6c5ce7", "bg": "#F5F3FF"
     },
     {
+        "t_en": "Bar-POS-Lite", "t_cn": "Bar-POS-Lite 极简酒吧收银", "t_th": "ระบบจัดการบาร์ Bar-POS-Lite",
+        "desc_en": "Lightweight touch-friendly Web POS for cocktail bars and craft pubs. Features Open Tabs, EMVCo PromptPay dynamic QR, inventory risk audit, and real-time Telegram sales alerts.",
+        "desc_cn": "专为鸡尾酒吧、清吧、精酿酒馆打造的轻量触屏 Web POS。支持流动桌台挂单 (Open Tabs)、PromptPay 动态码收银、员工库存盘点与 Telegram 实时风控播报。",
+        "desc_th": "ระบบ POS สำหรับบาร์ค็อกเทลและผับ รองรับระบบเปิดบิลโต๊ะ (Open Tabs), รับชำระผ่าน PromptPay QR ไดนามิก, ตรวจนับสต็อก และแจ้งเตือนยอดขายผ่าน Telegram แบบเรียลไทม์",
+        "url": "#", "is_local": True,
+        "icon": "🍸", "color": "#fd79a8", "bg": "#FDF2F7"
+    },
+    {
         "t_en": "BOLAB Ledger", "t_cn": "BOLAB 智能账本", "t_th": "สมุดบัญชีอัจฉริยะ BOLAB",
         "desc_en": "Smart, lightweight, multi-dimensional web accounting platform. Features personal, shop, and shared modes, multi-currency support (THB, CNY, USD), Chart.js analytics, and Firebase cloud sync.",
         "desc_cn": "高效美观的多维度多币种记账平台。支持个人账本、实用小店与共享模式，提供 THB/CNY/USD 汇率核算、Chart.js 可视化报表与 Firebase 云端同步。",
@@ -367,12 +375,44 @@ projects = [
         "icon": "📒", "color": "#00b894", "bg": "#E8F8F5"
     },
     {
+        "t_en": "BOLAB CRM (In Dev)", "t_cn": "BOLAB CRM 客户档案 (开发中)", "t_th": "ระบบจัดการลูกค้า BOLAB CRM (กำลังพัฒนา)",
+        "desc_en": "[In Development] Trilingual (ZH/EN/TH) client dossier & business interaction CRM for cross-border enterprises in Thailand. Features instant multilingual search, business timeline, and multi-tenant isolation.",
+        "desc_cn": "【开发中】专为泰国及中泰跨境出海企业打造的中英泰三语客户档案与业务管理系统。支持三语姓名秒搜、全周期业务往来时间轴与多租户数据隔离。",
+        "desc_th": "[กำลังพัฒนา] ระบบจัดการฐานข้อมูลลูกค้าและประวัติการติดต่อ 3 ภาษา (ไทย/จีน/อังกฤษ) สำหรับธุรกิจในไทย รองรับการค้นหาอัจฉริยะและไทม์ไลน์ประวัติธุรกรรม",
+        "url": "#", "is_local": True,
+        "icon": "📇", "color": "#4834d4", "bg": "#F0EEFA"
+    },
+    {
         "t_en": "BOLAB Market", "t_cn": "BOLAB 信任网络集市与社区团购", "t_th": "ตลาด BOLAB (ตลาดเครือข่ายความเชื่อมั่นและซื้อกลุ่ม)",
         "desc_en": "Private trust-network marketplace & community group-buy platform. Features 1-click personal store setup, custom seller pages, trust reviews, BOLAB Wallet, and optional lottery search tools.",
         "desc_cn": "基于信任网络的私域集市与社区团购平台。支持个人/微小商家一键开店、专属落地页、信用评价体系、BOLAB 钱包余额及辅助彩票搜号。",
         "desc_th": "แพลตฟอร์มตลาดเครือข่ายความเชื่อมั่นและซื้อกลุ่มชุมชน รองรับการเปิดร้านค้าส่วนตัว, หน้าเพจผู้ขายแบบกำหนดเอง, ระบบรีวิวเครดิต และเครื่องมือค้นหาเลขหวย",
         "url": "#", "is_local": True,
         "icon": "🛒", "color": "#ff7675", "bg": "#FDEDEC"
+    },
+    {
+        "t_en": "BOLAB Compare", "t_cn": "BOLAB Compare 泰国电商比价", "t_th": "ผู้ช่วยเปรียบเทียบราคา BOLAB Compare",
+        "desc_en": "Smart price comparison assistant for Thailand e-commerce. Aggregates Shopee, Lazada, TikTok Shop, and local merchants with instant lowest price tracking and coupon alerts.",
+        "desc_cn": "泰国三大电商智能比价助手。一键聚合 Shopee、Lazada、TikTok Shop 及本地卖家商品，实时全网抓取最低价、领券提醒与价格走势。",
+        "desc_th": "เครื่องมือเปรียบเทียบราคาสินค้าบน Shopee, Lazada และ TikTok Shop ในไทย ค้นหาราคาที่ถูกที่สุดพร้อมติดตามคูปองส่วนลดแบบเรียลไทม์",
+        "url": "#", "is_local": True,
+        "icon": "🏷️", "color": "#e17055", "bg": "#FDF3F0"
+    },
+    {
+        "t_en": "BOLAB Parcel", "t_cn": "BOLAB Parcel 泰国快递智能查询", "t_th": "ศูนย์รวมเช็คพัสดุไทย BOLAB Parcel",
+        "desc_en": "Smart Thai parcel tracking hub covering 11 major couriers (Flash, EMS, KEX, J&T, SPX, LEX, etc.) with phone-bound auto lookup, smart tracking number detection, and barcode scanning.",
+        "desc_cn": "泰国快递智能查询与包裹中心。覆盖 Flash、EMS、KEX、J&T、SPX、LEX 等 11 大主流快递，支持手机号免输一键查件、智能单号自动识别与面单扫码。",
+        "desc_th": "ศูนย์รวมเช็คพัสดุด่วนครอบคลุม 11 ขนส่งชั้นนำในไทย (Flash, EMS, KEX, J&T, SPX ฯลฯ) ตรวจจับเลขอัตโนมัติและค้นหาพัสดุจากเบอร์โทรศัพท์ที่ผูกไว้",
+        "url": "#", "is_local": True,
+        "icon": "📦", "color": "#00cec9", "bg": "#EBFBFB"
+    },
+    {
+        "t_en": "BOLAB Creator Hub", "t_cn": "BOLAB Creator Hub 创作者导航", "t_th": "ศูนย์รวมครีเอเตอร์ BOLAB Creator Hub",
+        "desc_en": "Knowledge directory and navigation hub for creators and video makers in Thailand. Curates top creators, visa insights, AI technology, food, travel, and cross-border opportunities.",
+        "desc_cn": "专为在泰创作者与自媒体打造的知识库与导航中心。收录优质博主、生活签证、AI 技术、美食旅游及跨境出海精选内容与合作对接。",
+        "desc_th": "ศูนย์รวมครีเอเตอร์และคลังความรู้สำหรับ YouTuber, TikToker ในไทย ครอบคลุมการใช้ชีวิต วีซ่า เทคโนโลยี AI ท่องเที่ยว และโอกาสทางธุรกิจ",
+        "url": "#", "is_local": True,
+        "icon": "🎥", "color": "#d4af37", "bg": "#FBF8EC"
     },
     {
         "t_en": "Thai Gold", "t_cn": "泰国黄金 (私有)", "t_th": "ทองคำไทย",

@@ -368,7 +368,290 @@
             line-height: 1.6;
         }
 
+
+        /* --- Portal Navigation, Search & Category Tabs --- */
+        .portal-nav-section {
+            margin-bottom: 35px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            position: relative;
+            z-index: 5;
+        }
+
+        .search-filter-row {
+            display: flex;
+            gap: 14px;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .search-box {
+            position: relative;
+            flex: 1;
+            min-width: 280px;
+            display: flex;
+            align-items: center;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 18px;
+            font-size: 1.1em;
+            color: rgba(255, 255, 255, 0.5);
+            pointer-events: none;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 13px 44px 13px 48px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 50px;
+            color: #ffffff;
+            font-size: 0.96rem;
+            font-family: inherit;
+            outline: none;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: all 0.25s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .search-box input::placeholder {
+            color: rgba(255, 255, 255, 0.45);
+        }
+
+        .search-box input:focus {
+            background: rgba(255, 255, 255, 0.14);
+            border-color: #f39422;
+            box-shadow: 0 0 20px rgba(243, 148, 34, 0.35);
+        }
+
+        .clear-search-btn {
+            position: absolute;
+            right: 14px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: #ffffff;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75em;
+            transition: all 0.2s;
+        }
+
+        .clear-search-btn:hover {
+            background: #e94560;
+        }
+
+        .quick-filter-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .filter-toggle-btn {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            color: rgba(255, 255, 255, 0.85);
+            padding: 11px 18px;
+            border-radius: 50px;
+            font-size: 0.88rem;
+            font-family: inherit;
+            font-weight: 700;
+            cursor: pointer;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            white-space: nowrap;
+            user-select: none;
+        }
+
+        .filter-toggle-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+            transform: translateY(-1px);
+        }
+
+        .filter-toggle-btn.active {
+            background: linear-gradient(90deg, #10ac84, #1dd1a1);
+            border-color: transparent;
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(16, 172, 132, 0.4);
+        }
+
+        /* Category Tabs Bar */
+        .category-tabs {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding: 4px 2px 8px 2px;
+            flex-wrap: wrap;
+            justify-content: center;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        .category-tabs::-webkit-scrollbar {
+            display: none;
+        }
+
+        .tab-btn {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: rgba(255, 255, 255, 0.82);
+            padding: 9px 16px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-family: inherit;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            white-space: nowrap;
+            transition: all 0.25s ease;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            user-select: none;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.16);
+            color: #ffffff;
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.35);
+        }
+
+        .tab-btn.active {
+            background: var(--primary-gradient);
+            background-size: 200% auto;
+            border-color: transparent;
+            color: #ffffff;
+            box-shadow: 0 4px 18px rgba(233, 69, 96, 0.45);
+            transform: scale(1.02);
+        }
+
+        .tab-count {
+            background: rgba(0, 0, 0, 0.22);
+            padding: 2px 7px;
+            border-radius: 12px;
+            font-size: 0.78em;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .tab-btn.active .tab-count {
+            background: rgba(255, 255, 255, 0.25);
+            color: #ffffff;
+        }
+
+        /* Results Meta Bar */
+        .results-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: rgba(255, 255, 255, 0.65);
+            font-size: 0.86rem;
+            padding: 0 6px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .results-meta b {
+            color: #f39422;
+        }
+
+        .reset-link {
+            color: #7dd3fc;
+            text-decoration: underline;
+            cursor: pointer;
+            margin-left: 6px;
+        }
+
+        /* Empty State */
+        .empty-state {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px dashed rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .empty-state-icon {
+            font-size: 3.5rem;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .empty-state-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        .empty-state-btn {
+            margin-top: 15px;
+            padding: 9px 22px;
+            border-radius: 30px;
+            background: var(--primary-gradient);
+            border: none;
+            color: #fff;
+            cursor: pointer;
+            font-weight: 700;
+            font-family: inherit;
+            transition: transform 0.2s;
+        }
+
+        .empty-state-btn:hover {
+            transform: scale(1.04);
+        }
+
+        /* Card Category Badge */
+        .card-cat-badge {
+            display: inline-block;
+            font-size: 0.74em;
+            padding: 2px 8px;
+            border-radius: 6px;
+            background: rgba(0, 0, 0, 0.05);
+            color: #555;
+            font-weight: 700;
+            margin-top: 6px;
+            letter-spacing: 0.2px;
+        }
+
         /* Mobile tweaks */
+        @media (max-width: 768px) {
+            .category-tabs {
+                justify-content: flex-start;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                padding-bottom: 8px;
+            }
+
+            .search-filter-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .quick-filter-group {
+                justify-content: flex-start;
+            }
+        }
+
         @media (max-width: 600px) {
             .hero-title {
                 font-size: 2.5rem;
@@ -404,6 +687,31 @@
             only.<br>
             <b>注意：</b>部分标记为“私有运行”的应用目前仅在本地环境演示。如需使用或单独部署，请通过下方联系方式与我取得联系。<br>
             หากคุณสนใจหรือต้องการติดตั้งแอปพลิเคชันส่วนตัวเหล่านี้ กรุณาติดต่อผ่านช่องทางด้านล่าง
+        </div>
+
+        <!-- Navigation, Search & Category Tabs -->
+        <div class="portal-nav-section">
+            <div class="search-filter-row">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="searchInput" placeholder="搜索应用名称、关键词或功能 (如: 诗集, 量化, POS, 泰铢, 比价...)" autocomplete="off">
+                    <button id="clearSearchBtn" class="clear-search-btn" title="清空搜索" style="display: none;">✕</button>
+                </div>
+                <div class="quick-filter-group">
+                    <button id="liveOnlyBtn" class="filter-toggle-btn" title="只查看已上线并可直接访问的项目">
+                        <span>🌐</span>
+                        <span>仅看公开体验 / Live</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="category-tabs" id="categoryTabs">
+                <!-- Injected via JavaScript -->
+            </div>
+
+            <div class="results-meta" id="resultsMeta">
+                <!-- Status summary injected via JavaScript -->
+            </div>
         </div>
 
         <div class="project-grid" id="projectGrid">
@@ -467,7 +775,7 @@
     <script>
         const projects = [
             {
-                t_en: "Command Center", t_cn: "战情指挥大屏", t_th: "แดชบอร์ดควบคุม Command Center",
+                cat: "quant", t_en: "Command Center", t_cn: "战情指挥大屏", t_th: "แดชบอร์ดควบคุม Command Center",
                 desc_en: "Unified real-time dashboard monitoring Crypto, Forex, Precious Metals, Indices, and ETF bots. Features cyber radar charts, concentric cockpit health gauges, automated Yahoo Finance fetching, and multi-currency ledger tracking.",
                 desc_cn: "独立的智能机器人战情大屏。统一监控加密货币、外汇、贵金属、股指与 ETF 机器人，提供炫酷赛博雷达图、同心圆环健康仪表盘、自适应汇率及出入金账本管理。",
                 desc_th: "แดชบอร์ดศูนย์ควบคุมบอทเทรดรวมแบบเรียลไทม์ ติดตามพอร์ตคริปโต, Forex, โลหะมีค่า, ดัชนีหุ้น และ ETF พร้อมแสดงผลแผนภูมิต้นไม้, เกจวัดสุขภาพ 3 มิติ และระบบบันทึกบัญชีอัตโนมัติ",
@@ -475,7 +783,7 @@
                 icon: "📡", color: "#e056fd", bg: "#FDF2F9"
             },
             {
-                t_en: "SET Grid Bot", t_cn: "证券网格交易 Bot", t_th: "บอทแจ้งเตือนซื้อขายแบบ Grid",
+                cat: "quant", t_en: "SET Grid Bot", t_cn: "证券网格交易 Bot", t_th: "บอทแจ้งเตือนซื้อขายแบบ Grid",
                 desc_en: "Telegram bot for grid-style price monitoring on SET securities. Auto alerts for buy/sell/take-profit with pyramid sizing. Supports custom budget, trade recording & Excel import.",
                 desc_cn: "基于 Telegram 的证券网格交易监控机器人。自动推送买入/卖出/止盈信号，支持金字塔仓位管理、自定义预算、交易记录与 Excel 导入。",
                 desc_th: "บอท Telegram สำหรับติดตามราคาหลักทรัพย์ in ตลาด SET แบบ Grid แจ้งเตือนซื้อ/ขาย/ทำกำไรอัตโนมัติ พร้อมระบบจัดการกระสุน, บันทึกการซื้อขาย และนำเข้าจาก Excel",
@@ -483,7 +791,7 @@
                 icon: "📈", color: "#0984e3", bg: "#EBF5FB"
             },
             {
-                t_en: "cTrader AI Grid Bot", t_cn: "cTrader AI 智能外汇网格机器人", t_th: "บอทเทรด Forex cTrader AI",
+                cat: "quant", t_en: "cTrader AI Grid Bot", t_cn: "cTrader AI 智能外汇网格机器人", t_th: "บอทเทรด Forex cTrader AI",
                 desc_en: "Bi-directional intelligent grid hedging for Forex (EUR/USD) with micro-lot support (0.01 lot) and leverage up to 1:500. Designed for small-capital robust arbitrage.",
                 desc_cn: "专为外汇市场（EUR/USD等）设计的智能双向对冲与轻量杠杆交易系统。支持0.01微型手起步，支持1:500高杠杆，低保证金稳健套利。",
                 desc_th: "ระบบเทรด Forex (EUR/USD) แบบ Grid อัจฉริยะสองทิศทาง รองรับ Micro-lots (0.01) เลเวอเรจสูงสุด 1:500 สำหรับทำกำไรส่วนต่างด้วยเงินทุนต่ำอย่างมั่นคง",
@@ -491,7 +799,7 @@
                 icon: "💹", color: "#2ecc71", bg: "#EAF2F8"
             },
             {
-                t_en: "Base Flash-Strike", t_cn: "Base 闪电对冲套利", t_th: "บอทจำลองทำกำไร Base Flash-Strike",
+                cat: "quant", t_en: "Base Flash-Strike", t_cn: "Base 闪电对冲套利", t_th: "บอทจำลองทำกำไร Base Flash-Strike",
                 desc_en: "High-velocity multi-DEX concentrated liquidity arbitrage engine on Base Mainnet. Integrates Aerodrome Slipstream, dynamic token discovery, and optimized smart contracts.",
                 desc_cn: "部署于 Base 主网的高性能多DEX集中流动性套利系统。支持 Aerodrome Slipstream、动态 Token 发现机制与定制的 Solidity 闪电贷智能合约。",
                 desc_th: "บอทจำลองและเทรด Arbitrage บนเครือข่าย Base ตรวจจับราคาส่วนต่างแบบ Real-time ระหว่าง Slipstream, Uniswap V3 และ V2 พร้อมยิงผ่านสัญญาอัจฉริยะ",
@@ -499,7 +807,7 @@
                 icon: "🏹", color: "#e74c3c", bg: "#FDEDEC"
             },
             {
-                t_en: "Crypto Auto-Bot", t_cn: "加密货币自动交易 Bot", t_th: "บอทเทรดคริปโตอัตโนมัติ",
+                cat: "quant", t_en: "Crypto Auto-Bot", t_cn: "加密货币自动交易 Bot", t_th: "บอทเทรดคริปโตอัตโนมัติ",
                 desc_en: "Automated trading engine for Binance TH (BTC/THB). Real-time price tracking via WebSockets, AI evaluation, and automated order execution. Features Telegram alerts and position management.",
                 desc_cn: "高效的加密货币自动交易引擎。通过 WebSockets 实时追踪价格，内置 AI 策略评估与订单执行，支持 Telegram 通知与仓位管理。",
                 desc_th: "เครื่องมือเทรดคริปโตอัตโนมัติสำหรับ Binance TH ติดตามราคาผ่าน WebSocket, ประเมินด้วย AI และส่งคำสั่งซื้อขายอัตโนมัติ พร้อมแจ้งเตือนผ่าน Telegram",
@@ -507,7 +815,7 @@
                 icon: "⚡", color: "#f39c12", bg: "#FEF5E7"
             },
             {
-                t_en: "cTrader AI Indices Grid Bot", t_cn: "cTrader AI 智能股指网格机器人", t_th: "บอทเทรดดัชนี cTrader AI",
+                cat: "quant", t_en: "cTrader AI Indices Grid Bot", t_cn: "cTrader AI 智能股指网格机器人", t_th: "บอทเทรดดัชนี cTrader AI",
                 desc_en: "cTrader-based index grid trading engine targeting US and European stock indices (NAS100, SPX500, US30). Implements ATR-based dynamic spacing, asymmetric hedge ratios, and spread protection.",
                 desc_cn: "基于 cTrader 的股指网格交易系统。专门针对纳指 (NAS100)、标普 (SPX500) 等主流指数，支持自适应 ATR 间距、动态对冲机制及暴跌断路保护。",
                 desc_th: "บอทเทรดดัชนี cTrader แบบ Grid มุ่งเน้นดัชนีหุ้นหลัก (NAS100, SPX500, US30) พร้อมระบบปรับระยะกริดอัตโนมัติตามความผันผวน (ATR) และการป้องกันค่าสเปรด",
@@ -515,7 +823,7 @@
                 icon: "🏛️", color: "#0abde3", bg: "#EAF9FD"
             },
             {
-                t_en: "cTrader AI Precious Metals Grid Bot", t_cn: "cTrader AI 智能贵金属网格机器人", t_th: "บอทเทรดโลหะมีค่า cTrader AI",
+                cat: "quant", t_en: "cTrader AI Precious Metals Grid Bot", t_cn: "cTrader AI 智能贵金属网格机器人", t_th: "บอทเทรดโลหะมีค่า cTrader AI",
                 desc_en: "cTrader-based precious metals trading system optimized for XAUUSD (Gold). Employs micro-lot precision, symmetry indicators, and a counter-hedge riposte engine to withstand high volatility.",
                 desc_cn: "基于 cTrader 的贵金属网格交易系统。针对黄金 (XAUUSD) 的高波动特性进行深度优化，利用微型仓位控制与双向对冲利刃引擎进行稳健套利。",
                 desc_th: "บอทเทรดโลหะมีค่า (ทองคำ XAUUSD) บน cTrader ออกแบบมาสำหรับรับมือกับความผันผวนสูง ด้วยการจัดการความเสี่ยงแบบ Micro-lots และบอทคู่อะล็อกสองทิศทาง",
@@ -523,7 +831,7 @@
                 icon: "🪙", color: "#e1b12c", bg: "#FCF8E9"
             },
             {
-                t_en: "DeFx-Quant Bot", t_cn: "DeFx-Quant AI 链上量化对冲机器人", t_th: "บอทเทรดคริปโตและ RWA DeFx-Quant",
+                cat: "quant", t_en: "DeFx-Quant Bot", t_cn: "DeFx-Quant AI 链上量化对冲机器人", t_th: "บอทเทรดคริปโตและ RWA DeFx-Quant",
                 desc_en: "Automated quantitative trading system on Robinhood Chain (Arbitrum L2). Features Brain-Spinal Cord-Shield architecture, AI-driven strategy switching (Gemini API), and O(1) microsecond risk protection for RWA and crypto assets.",
                 desc_cn: "运行于 Arbitrum L2/Robinhood Chain 的全自动量化套利系统。采用“大脑-脊髓-盾牌”三层架构，结合 Gemini AI 动态策略预测与微秒级风控保护。",
                 desc_th: "ระบบเทรดคริปโตและ RWA อัตโนมัติบน Robinhood Chain (Arbitrum L2) ด้วยสถาปัตยกรรม Brain-Spinal Cord-Shield พร้อม AI Gemini ประเมินกลยุทธ์และระบบป้องกันความเสี่ยง",
@@ -531,7 +839,7 @@
                 icon: "🧬", color: "#70a1ff", bg: "#EAF2FF"
             },
             {
-                t_en: "TalkMate", t_cn: "智能外语对话", t_th: "TalkMate (ทอล์คเมท)",
+                cat: "ai_edu", t_en: "TalkMate", t_cn: "智能外语对话", t_th: "TalkMate (ทอล์คเมท)",
                 desc_en: "AI-powered language learning platform. Practice Thai, Chinese, and English with an AI tutor. Connect with language exchange partners.",
                 desc_cn: "基于 AI 的外语学习平台：与 AI 导师练习泰语、汉语和英语。支持真人老师对接与语伴交流，即时沉浸式练习。",
                 desc_th: "แพลตฟอร์มเรียนภาษาด้วย AI ฝึกภาษาไทย จีน และอังกฤษกับติวเตอร์อัจฉริยะ พร้อมระบบจับคู่แลกเปลี่ยนภาษาแบบเรียลไทม์",
@@ -539,7 +847,7 @@
                 icon: "🗣️", color: "#6c5ce7", bg: "#F5F3FF"
             },
             {
-                t_en: "Grade 2 Writing I", t_cn: "二年级上册写字表", t_th: "ฝึกเขียนไทย เทอม 1",
+                cat: "ai_edu", t_en: "Grade 2 Writing I", t_cn: "二年级上册写字表", t_th: "ฝึกเขียนไทย เทอม 1",
                 desc_en: "Supportive digital writing practice for school students.",
                 desc_cn: "小学语文二年级上册电子写字表，随时随地练习笔画与发音。",
                 desc_th: "ตารางฝึกเขียนแบบดิจิทัลสำหรับนักเรียนประถม ฝึกฝนได้ทุกที่ทุกเวลา",
@@ -547,7 +855,7 @@
                 icon: "✍️", color: "#1abc9c", bg: "#F0FFFE"
             },
             {
-                t_en: "Grade 2 Writing II", t_cn: "二年级下册写字表", t_th: "ฝึกเขียนไทย เทอม 2",
+                cat: "ai_edu", t_en: "Grade 2 Writing II", t_cn: "二年级下册写字表", t_th: "ฝึกเขียนไทย เทอม 2",
                 desc_en: "Digital writing practice for Grade 2 (Term 2) students. Features stroke animation, pronunciation guide, and interactive quizzes.",
                 desc_cn: "小学语文二年级下册电子生字小助手，支持动态笔顺展示、标准朗读及课后小测试。",
                 desc_th: "ตารางฝึกเขียนอักษรจีนดิจิทัลสำหรับนักเรียนประถมปีที่ 2 (เทอม 2) พร้อมตัวอย่างการขีด, การออกเสียง และแบบทดสอบ",
@@ -555,7 +863,7 @@
                 icon: "📖", color: "#10ac84", bg: "#EBFDF9"
             },
             {
-                t_en: "AI Store Manager", t_cn: "AI 连锁店长 (KDS)", t_th: "ผู้จัดการร้าน AI",
+                cat: "business", t_en: "AI Store Manager", t_cn: "AI 连锁店长 (KDS)", t_th: "ผู้จัดการร้าน AI",
                 desc_en: "Independent AI shop manager with KDS tablet UI, AI polish & finance stats.",
                 desc_cn: "独立的 AI 门店管理助手：KDS 看板、AI 润色指令、实时 50/50 营收核算。",
                 desc_th: "ระบบจัดการร้านค้า AI อัจฉริยะ พร้อมหน้าจอ KDS, การขัดเกลาคำสั่ง และสรุปรายได้",
@@ -563,7 +871,7 @@
                 icon: "👨‍🍳", color: "#6c5ce7", bg: "#F5F3FF"
             },
             {
-                t_en: "Bar-POS-Lite", t_cn: "Bar-POS-Lite 极简酒吧收银", t_th: "ระบบจัดการบาร์ Bar-POS-Lite",
+                cat: "business", t_en: "Bar-POS-Lite", t_cn: "Bar-POS-Lite 极简酒吧收银", t_th: "ระบบจัดการบาร์ Bar-POS-Lite",
                 desc_en: "Lightweight touch-friendly Web POS for cocktail bars and craft pubs. Features Open Tabs, EMVCo PromptPay dynamic QR, inventory risk audit, and real-time Telegram sales alerts.",
                 desc_cn: "专为鸡尾酒吧、清吧、精酿酒馆打造的轻量触屏 Web POS。支持流动桌台挂单 (Open Tabs)、PromptPay 动态码收银、员工库存盘点与 Telegram 实时风控播报。",
                 desc_th: "ระบบ POS สำหรับบาร์ค็อกเทลและผับ รองรับระบบเปิดบิลโต๊ะ (Open Tabs), รับชำระผ่าน PromptPay QR ไดนามิก, ตรวจนับสต็อก และแจ้งเตือนยอดขายผ่าน Telegram แบบเรียลไทม์",
@@ -571,7 +879,7 @@
                 icon: "🍸", color: "#fd79a8", bg: "#FDF2F7"
             },
             {
-                t_en: "BOLAB Ledger", t_cn: "BOLAB 智能账本", t_th: "สมุดบัญชีอัจฉริยะ BOLAB",
+                cat: "business", t_en: "BOLAB Ledger", t_cn: "BOLAB 智能账本", t_th: "สมุดบัญชีอัจฉริยะ BOLAB",
                 desc_en: "Smart, lightweight, multi-dimensional web accounting platform. Features personal, shop, and shared modes, multi-currency support (THB, CNY, USD), Chart.js analytics, and Firebase cloud sync.",
                 desc_cn: "高效美观的多维度多币种记账平台。支持个人账本、实用小店与共享模式，提供 THB/CNY/USD 汇率核算、Chart.js 可视化报表与 Firebase 云端同步。",
                 desc_th: "แพลตฟอร์มบันทึกรายรับ-รายจ่ายอัจฉริยะแบบมิติหลากหลาย รองรับโหมดส่วนตัว ร้านค้า และโหมดแบ่งปัน (Shared) พร้อมคำนวณหลายสกุลเงิน (THB, CNY, USD) และกราฟวิเคราะห์ Chart.js",
@@ -579,7 +887,7 @@
                 icon: "📒", color: "#00b894", bg: "#E8F8F5"
             },
             {
-                t_en: "BOLAB CRM (In Dev)", t_cn: "BOLAB CRM 客户档案 (开发中)", t_th: "ระบบจัดการลูกค้า BOLAB CRM (กำลังพัฒนา)",
+                cat: "business", t_en: "BOLAB CRM (In Dev)", t_cn: "BOLAB CRM 客户档案 (开发中)", t_th: "ระบบจัดการลูกค้า BOLAB CRM (กำลังพัฒนา)",
                 desc_en: "[In Development] Trilingual (ZH/EN/TH) client dossier & business interaction CRM for cross-border enterprises in Thailand. Features instant multilingual search, business timeline, and multi-tenant isolation.",
                 desc_cn: "【开发中】专为泰国及中泰跨境出海企业打造的中英泰三语客户档案与业务管理系统。支持三语姓名秒搜、全周期业务往来时间轴与多租户数据隔离。",
                 desc_th: "[กำลังพัฒนา] ระบบจัดการฐานข้อมูลลูกค้าและประวัติการติดต่อ 3 ภาษา (ไทย/จีน/อังกฤษ) สำหรับธุรกิจในไทย รองรับการค้นหาอัจฉริยะและไทม์ไลน์ประวัติธุรกรรม",
@@ -587,7 +895,7 @@
                 icon: "📇", color: "#4834d4", bg: "#F0EEFA"
             },
             {
-                t_en: "BOLAB Market", t_cn: "BOLAB 信任网络集市与社区团购", t_th: "ตลาด BOLAB (ตลาดเครือข่ายความเชื่อมั่นและซื้อกลุ่ม)",
+                cat: "business", t_en: "BOLAB Market", t_cn: "BOLAB 信任网络集市与社区团购", t_th: "ตลาด BOLAB (ตลาดเครือข่ายความเชื่อมั่นและซื้อกลุ่ม)",
                 desc_en: "Private trust-network marketplace & community group-buy platform. Features 1-click personal store setup, custom seller pages, trust reviews, BOLAB Wallet, and optional lottery search tools.",
                 desc_cn: "基于信任网络的私域集市与社区团购平台。支持个人/微小商家一键开店、专属落地页、信用评价体系、BOLAB 钱包余额及辅助彩票搜号。",
                 desc_th: "แพลตฟอร์มตลาดเครือข่ายความเชื่อมั่นและซื้อกลุ่มชุมชน รองรับการเปิดร้านค้าส่วนตัว, หน้าเพจผู้ขายแบบกำหนดเอง, ระบบรีวิวเครดิต และเครื่องมือค้นหาเลขหวย",
@@ -595,7 +903,7 @@
                 icon: "🛒", color: "#ff7675", bg: "#FDEDEC"
             },
             {
-                t_en: "BOLAB Compare", t_cn: "BOLAB Compare 泰国电商比价", t_th: "ผู้ช่วยเปรียบเทียบราคา BOLAB Compare",
+                cat: "life", t_en: "BOLAB Compare", t_cn: "BOLAB Compare 泰国电商比价", t_th: "ผู้ช่วยเปรียบเทียบราคา BOLAB Compare",
                 desc_en: "Smart price comparison assistant for Thailand e-commerce. Aggregates Shopee, Lazada, TikTok Shop, and local merchants with instant lowest price tracking and coupon alerts.",
                 desc_cn: "泰国三大电商智能比价助手。一键聚合 Shopee、Lazada、TikTok Shop 及本地卖家商品，实时全网抓取最低价、领券提醒与价格走势。",
                 desc_th: "เครื่องมือเปรียบเทียบราคาสินค้าบน Shopee, Lazada และ TikTok Shop ในไทย ค้นหาราคาที่ถูกที่สุดพร้อมติดตามคูปองส่วนลดแบบเรียลไทม์",
@@ -603,7 +911,7 @@
                 icon: "🏷️", color: "#e17055", bg: "#FDF3F0"
             },
             {
-                t_en: "BOLAB Parcel", t_cn: "BOLAB Parcel 泰国快递智能查询", t_th: "ศูนย์รวมเช็คพัสดุไทย BOLAB Parcel",
+                cat: "life", t_en: "BOLAB Parcel", t_cn: "BOLAB Parcel 泰国快递智能查询", t_th: "ศูนย์รวมเช็คพัสดุไทย BOLAB Parcel",
                 desc_en: "Smart Thai parcel tracking hub covering 11 major couriers (Flash, EMS, KEX, J&T, SPX, LEX, etc.) with phone-bound auto lookup, smart tracking number detection, and barcode scanning.",
                 desc_cn: "泰国快递智能查询与包裹中心。覆盖 Flash、EMS、KEX、J&T、SPX、LEX 等 11 大主流快递，支持手机号免输一键查件、智能单号自动识别与面单扫码。",
                 desc_th: "ศูนย์รวมเช็คพัสดุด่วนครอบคลุม 11 ขนส่งชั้นนำในไทย (Flash, EMS, KEX, J&T, SPX ฯลฯ) ตรวจจับเลขอัตโนมัติและค้นหาพัสดุจากเบอร์โทรศัพท์ที่ผูกไว้",
@@ -611,7 +919,7 @@
                 icon: "📦", color: "#00cec9", bg: "#EBFBFB"
             },
             {
-                t_en: "BOLAB Creator Hub", t_cn: "BOLAB Creator Hub 创作者导航", t_th: "ศูนย์รวมครีเอเตอร์ BOLAB Creator Hub",
+                cat: "culture", t_en: "BOLAB Creator Hub", t_cn: "BOLAB Creator Hub 创作者导航", t_th: "ศูนย์รวมครีเอเตอร์ BOLAB Creator Hub",
                 desc_en: "Knowledge directory and navigation hub for creators and video makers in Thailand. Curates top creators, visa insights, AI technology, food, travel, and cross-border opportunities.",
                 desc_cn: "专为在泰创作者与自媒体打造的知识库与导航中心。收录优质博主、生活签证、AI 技术、美食旅游及跨境出海精选内容与合作对接。",
                 desc_th: "ศูนย์รวมครีเอเตอร์และคลังความรู้สำหรับ YouTuber, TikToker ในไทย ครอบคลุมการใช้ชีวิต วีซ่า เทคโนโลยี AI ท่องเที่ยว และโอกาสทางธุรกิจ",
@@ -619,7 +927,7 @@
                 icon: "🎥", color: "#d4af37", bg: "#FBF8EC"
             },
             {
-                t_en: "Zhou Yong Poetry Anthology", t_cn: "一个人的诗经 · 周庸诗集", t_th: "บทกวีคลาสสิก โจวยง (Zhou Yong Poetry)",
+                cat: "culture", t_en: "Zhou Yong Poetry Anthology", t_cn: "一个人的诗经 · 周庸诗集", t_th: "บทกวีคลาสสิก โจวยง (Zhou Yong Poetry)",
                 desc_en: "Digital poetry collection 'The Book of Songs of One' by Mr. Zhou Yong. Features classical Chinese poems, verses on overseas travels, nostalgic memories, and friendships. Optimized for seniors with large fonts, vertical/horizontal layout, and shareable cards.",
                 desc_cn: "周庸先生毕生诗词集粹《一个人的诗经》，汇聚平生心血，收录客海萍踪、故园情愫、四时清赏与酬唱知交等数百首真迹诗篇。支持大字号适老阅读、横竖排版切换与美图雅卡分享。",
                 desc_th: "รวมบทกวีคลาสสิกอันทรงคุณค่าโดยท่านอาจารย์โจวยง (Zhou Yong) 'คัมภีร์กวีของผู้เดียวดาย' รวบรวมบทกวีจีนดั้งเดิม การเดินทาง และมิตรภาพ ออกแบบเพื่อผู้สูงวัยด้วยตัวอักษรขนาดใหญ่และสลับแนวตั้ง-แนวนอน",
@@ -627,7 +935,7 @@
                 icon: "📜", color: "#b33939", bg: "#FDFBF7"
             },
             {
-                t_en: "Sanya Sunshine Art Troupe", t_cn: "三亚阳光爱心艺术团 · 琼泰候鸟", t_th: "คณะศิลปะซานย่า แสงตะวันและไออุ่น (Sanya Art Troupe)",
+                cat: "culture", t_en: "Sanya Sunshine Art Troupe", t_cn: "三亚阳光爱心艺术团 · 琼泰候鸟", t_th: "คณะศิลปะซานย่า แสงตะวันและไออุ่น (Sanya Art Troupe)",
                 desc_en: "Sanya Sunshine Art Troupe & Hua Hin Silver Health Club (Inaugural Issue). Celebrating the vibrant artistic spirit, lifestyle medicine practices, and dual-city retirement lifestyle between Sanya, Hainan and Hua Hin, Thailand.",
                 desc_cn: "三亚阳光爱心艺术团与华欣银发健康社（琼泰候鸟创刊号）。依托海南三亚候鸟高知圈层与泰国华欣小院慢养生活，呈现银发艺术风采、康养实践与中泰双城晚年生活纪实。",
                 desc_th: "คณะศิลปะและการแสดงผู้สูงวัยซานย่า-หัวหิน รวบรวมผลงานการแสดง สุขภาพบำบัด และเรื่องราวการใช้ชีวิตวัยเกษียณอันเปี่ยมสุขระหว่างซานย่า (ไหหลำ) และหัวหิน (ไทย)",
@@ -635,7 +943,7 @@
                 icon: "🌴", color: "#991B1B", bg: "#FDF8F7"
             },
             {
-                t_en: "Thai Gold", t_cn: "泰国黄金 (私有)", t_th: "ทองคำไทย",
+                cat: "life", t_en: "Thai Gold", t_cn: "泰国黄金 (私有)", t_th: "ทองคำไทย",
                 desc_en: "Professional monitoring of Thai gold market and FOREX rates. [Private Only]",
                 desc_cn: "实时监控泰国金价与汇率。该项目目前仅提供私有化部署测试。",
                 desc_th: "ติดตามราคาทองคำและอัตราแลกเปลี่ยน [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -643,7 +951,7 @@
                 icon: "🥇", color: "#f1c40f", bg: "#FFFDF0"
             },
             {
-                t_en: "Thai Lottery", t_cn: "泰国彩票 (私有)", t_th: "หวยไทย",
+                cat: "life", t_en: "Thai Lottery", t_cn: "泰国彩票 (私有)", t_th: "หวยไทย",
                 desc_en: "Advanced AI statistical model for lottery predictions. [Private]",
                 desc_cn: "基于历史大数据和 AI 算法的彩票预测工具。目前仅提供私有化部署。",
                 desc_th: "เครื่องมือทำนายเลขหวยด้วย AI [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -651,7 +959,7 @@
                 icon: "🎰", color: "#e74c3c", bg: "#FFF0F0"
             },
             {
-                t_en: "Tarot Spreads", t_cn: "塔罗牌阵", t_th: "ไพ่ยิปซี",
+                cat: "ai_edu", t_en: "Tarot Spreads", t_cn: "塔罗牌阵", t_th: "ไพ่ยิปซี",
                 desc_en: "Spiritual guidance via card spreads with live interpretation. [Commercial Project]",
                 desc_cn: "【付费项目】每日塔罗指引，真人解析，帮助您探索内心。先免费体验吧。",
                 desc_th: "เริ่มต้นวันใหม่ด้วยคำทำนาย ไพ่ยิปซีเพื่อค้นหาคำตอบและแนวทางชีวิต",
@@ -659,7 +967,7 @@
                 icon: "🔮", color: "#9b59b6", bg: "#FAF5FF"
             },
             {
-                t_en: "Thai FX Assistant", t_cn: "泰铢汇率助手", t_th: "ผู้ช่วยอัตราแลกเปลี่ยน",
+                cat: "life", t_en: "Thai FX Assistant", t_cn: "泰铢汇率助手", t_th: "ผู้ช่วยอัตราแลกเปลี่ยน",
                 desc_en: "Intelligent LINE assistant for exchange rates. Command 'Rate'.",
                 desc_cn: "泰铢汇率 AI 智导。在 LINE 中发送指令“汇率”即可获取实时兑换行情。",
                 desc_th: "ผู้ช่วยอัจฉริยะด้านอัตราแลกเปลี่ยน พิมพ์คำสั่ง 'Rate' เพื่อตรวจสอบราคาแบบทันที",
@@ -667,7 +975,7 @@
                 icon: "🤖", color: "#2980b9", bg: "#F0F8FF"
             },
             {
-                t_en: "PP-Pay Business", t_cn: "PromptPay 商业收银", t_th: "ระบบ PromptPay รับชำระ",
+                cat: "business", t_en: "PP-Pay Business", t_cn: "PromptPay 商业收银", t_th: "ระบบ PromptPay รับชำระ",
                 desc_en: "Custom amount collection tool with automatic slip verification.",
                 desc_cn: "【付费项目】支持自定义金额的 PromptPay 收款工具，内置回执自动核验功能。",
                 desc_th: "เครื่องมือรับชำระเงินที่กำหนดราคาได้เอง พร้อมระบบตรวจสอบสลิปอัตโนมัติ",
@@ -676,7 +984,7 @@
                 local_icon: "PromptPay.png"
             },
             {
-                t_en: "Visa Butler", t_cn: "智能签证管家", t_th: "ผู้ช่วยขอวีซ่าอัจฉริยะ",
+                cat: "life", t_en: "Visa Butler", t_cn: "智能签证管家", t_th: "ผู้ช่วยขอวีซ่าอัจฉริยะ",
                 desc_en: "Smart alerts for Passport expiry, Visa renewals, and 90-day reporting.",
                 desc_cn: "签证与护照管家：提供护照过期、签证续签及 90 天报到自动预警提醒。",
                 desc_th: "ระบบแจ้งเตือนอัจฉริยะสำหรับพาสปอร์ต, ต่ออายุวีซ่า และรายงานตัว 90 วัน",
@@ -684,7 +992,7 @@
                 icon: "🛂", color: "#8e44ad", bg: "#F5EEF8"
             },
             {
-                t_en: "Form Wizard", t_cn: "智能表单向导 (私有)", t_th: "ตัวช่วยสร้างแบบฟอร์ม",
+                cat: "life", t_en: "Form Wizard", t_cn: "智能表单向导 (私有)", t_th: "ตัวช่วยสร้างแบบฟอร์ม",
                 desc_en: "Smart form generator for any purpose. [Private Only]",
                 desc_cn: "万能智能表单生成器。该项目目前仅提供私有化部署测试。",
                 desc_th: "เครื่องมือสร้างแบบฟอร์มอัจฉริยะ [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -692,7 +1000,7 @@
                 icon: "📝", color: "#16a085", bg: "#E8F8F5"
             },
             {
-                t_en: "Amulet Monitor Pro", t_cn: "佛牌监控 (AI 专业版)", t_th: "Amulet Monitor Pro (AI)",
+                cat: "ai_edu", t_en: "Amulet Monitor Pro", t_cn: "佛牌监控 (AI 专业版)", t_th: "Amulet Monitor Pro (AI)",
                 desc_en: "Advanced AI tracking with Gemini Pro. Professional dashboard & Telegram alerts.",
                 desc_cn: "基于 Gemini Pro AI 的专业佛牌监控系统。提供个人专属面板与实时推送。",
                 desc_th: "ระบบติดตามพระเครื่องอัจฉริยะด้วย AI Gemini Pro พร้อมแดชบอร์ดส่วนตัวและแจ้งเตือนผ่าน Telegram",
@@ -700,7 +1008,7 @@
                 icon: "🛡️", color: "#d35400", bg: "#FDF2E9"
             },
             {
-                t_en: "PP-Pay Global", t_cn: "全球聚合支付 (私有)", t_th: "ระบบรวมการชำระเงินทั่วโลก",
+                cat: "business", t_en: "PP-Pay Global", t_cn: "全球聚合支付 (私有)", t_th: "ระบบรวมการชำระเงินทั่วโลก",
                 desc_en: "Enterprise payment gateway middleware. [Private Only]",
                 desc_cn: "企业级聚合支付中台。该项目目前暂停公共访问，仅供私有测试。",
                 desc_th: "ระบบรวมการชำระเงินระดับองค์กร [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -708,7 +1016,7 @@
                 icon: "🌐", color: "#2c3e50", bg: "#ECF0F1"
             },
             {
-                t_en: "MyAI Local Chat", t_cn: "本地 AI 聊天机器人", t_th: "แชทบอท AI ท้องถิ่น",
+                cat: "ai_edu", t_en: "MyAI Local Chat", t_cn: "本地 AI 聊天机器人", t_th: "แชทบอท AI ท้องถิ่น",
                 desc_en: "Private AI assistant using LM Studio models and local Whisper voice transcription.",
                 desc_cn: "私有化 AI 助手，基于 LM Studio 本地模型，支持语音转文字与多语种交互。",
                 desc_th: "ผู้ช่วย AI ส่วนตัวโดยใช้โมเดล LM Studio และการถอดเสียง Whisper ท้องถิ่น",
@@ -716,7 +1024,7 @@
                 icon: "🛸", color: "#6c5ce7", bg: "#EBEDEF"
             },
             {
-                t_en: "LINE Accounting Bot", t_cn: "LINE 记账机器人 (私有)", t_th: "บอทบัญชี LINE",
+                cat: "life", t_en: "LINE Accounting Bot", t_cn: "LINE 记账机器人 (私有)", t_th: "บอทบัญชี LINE",
                 desc_en: "Private accounting bot for groups with Google Sheets sync. [Private Only]",
                 desc_cn: "基于 LINE 群组的私有记账机器人。该项目目前仅供私有化演示。",
                 desc_th: "บอทบัญชีส่วนตัวในกลุ่ม LINE [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -724,7 +1032,7 @@
                 icon: "📊", color: "#00b900", bg: "#ECF0F1"
             },
             {
-                t_en: "QR Menu", t_cn: "扫码点单系统 (私有)", t_th: "ระบบสั่งอาหาร QR",
+                cat: "business", t_en: "QR Menu", t_cn: "扫码点单系统 (私有)", t_th: "ระบบสั่งอาหาร QR",
                 desc_en: "Digital QR code menu and ordering system for restaurants. [Private Only]",
                 desc_cn: "专业餐饮扫码点单系统。目前仅供私有化部署演示。",
                 desc_th: "ระบบสั่งอาหารผ่าน QR Code สำหรับร้านอาหาร รองรับหลายสาขา พร้อมระบบจัดการออเดอร์",
@@ -733,65 +1041,234 @@
             }
         ];
 
+        const categories = [
+            { id: 'all', icon: '🌟', label_cn: '全部应用', label_en: 'All Projects', label_th: 'ทั้งหมด' },
+            { id: 'quant', icon: '📈', label_cn: '量化交易', label_en: 'Quant & Bots', label_th: 'บอทเทรด' },
+            { id: 'business', icon: '💼', label_cn: '商业收银', label_en: 'Business & POS', label_th: 'ธุรกิจ & POS' },
+            { id: 'life', icon: '🇹🇭', label_cn: '生活实用', label_en: 'Life & Tools', label_th: 'ใช้ชีวิตในไทย' },
+            { id: 'culture', icon: '📜', label_cn: '文化展馆', label_en: 'Culture & Showcase', label_th: 'วัฒนธรรม' },
+            { id: 'ai_edu', icon: '🤖', label_cn: 'AI 与智趣', label_en: 'AI & Learning', label_th: 'AI & เรียนรู้' }
+        ];
+
+        // State variables
+        let currentCategory = 'all';
+        let liveOnly = false;
+        let searchQuery = '';
+
+        // Check URL Hash for direct linking
+        const hashVal = (window.location.hash || '').replace('#', '');
+        if (categories.some(c => c.id === hashVal)) {
+            currentCategory = hashVal;
+        }
+
         const grid = document.getElementById('projectGrid');
+        const categoryTabs = document.getElementById('categoryTabs');
+        const searchInput = document.getElementById('searchInput');
+        const clearSearchBtn = document.getElementById('clearSearchBtn');
+        const liveOnlyBtn = document.getElementById('liveOnlyBtn');
+        const resultsMeta = document.getElementById('resultsMeta');
 
-        projects.forEach((p, index) => {
-            const card = document.createElement('div');
-            card.className = 'card';
-            card.style.borderColor = p.color + '40'; // 25% opacity border
+        function renderCategoryTabs() {
+            categoryTabs.innerHTML = '';
+            categories.forEach(cat => {
+                const count = cat.id === 'all' 
+                    ? projects.length 
+                    : projects.filter(p => p.cat === cat.id).length;
+                
+                const btn = document.createElement('button');
+                btn.className = `tab-btn ${cat.id === currentCategory ? 'active' : ''}`;
+                btn.innerHTML = `${cat.icon} <span>${cat.label_cn}</span> <span class="tab-count">${count}</span>`;
+                btn.title = `${cat.label_en} / ${cat.label_th}`;
+                btn.addEventListener('click', () => {
+                    if (currentCategory === cat.id) return;
+                    currentCategory = cat.id;
+                    if (cat.id === 'all') {
+                        history.replaceState(null, '', window.location.pathname + window.location.search);
+                    } else {
+                        window.location.hash = cat.id;
+                    }
+                    renderCategoryTabs();
+                    applyFilter();
+                });
+                categoryTabs.appendChild(btn);
+            });
+        }
 
-            // Check for local icon overrides (PromptPay)
-            let watermark = `<div class="bg-watermark">${p.icon}</div>`;
-            if (p.local_icon) {
-                watermark = `<img src="${p.local_icon}" class="bg-image-watermark">`;
+        function escapeHtml(str) {
+            return String(str).replace(/[&<>"']/g, m => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[m]));
+        }
+
+        function updateMeta(displayedCount) {
+            let html = `<span>共 <b>${projects.length}</b> 个项目 · 当前展示 <b>${displayedCount}</b> 个</span>`;
+            const conditions = [];
+            if (currentCategory !== 'all') {
+                const curCat = categories.find(c => c.id === currentCategory);
+                if (curCat) conditions.push(`${curCat.icon} ${curCat.label_cn}`);
+            }
+            if (liveOnly) {
+                conditions.push(`🌐 仅看公开体验`);
+            }
+            if (searchQuery) {
+                conditions.push(`包含关键词 “${escapeHtml(searchQuery)}”`);
+            }
+            if (conditions.length > 0) {
+                html += `<span>当前筛选: <b>${conditions.join(' + ')}</b> <a class="reset-link" onclick="resetFilters()">重置筛选</a></span>`;
+            }
+            resultsMeta.innerHTML = html;
+        }
+
+        window.resetFilters = function() {
+            currentCategory = 'all';
+            liveOnly = false;
+            searchQuery = '';
+            searchInput.value = '';
+            clearSearchBtn.style.display = 'none';
+            liveOnlyBtn.classList.remove('active');
+            history.replaceState(null, '', window.location.pathname + window.location.search);
+            renderCategoryTabs();
+            applyFilter();
+        };
+
+        function applyFilter() {
+            const query = searchQuery.trim().toLowerCase();
+            const filtered = projects.filter(p => {
+                // Category match
+                if (currentCategory !== 'all' && p.cat !== currentCategory) {
+                    return false;
+                }
+                // Live only match
+                if (liveOnly && p.is_local) {
+                    return false;
+                }
+                // Search query match
+                if (query) {
+                    const matchEn = (p.t_en || '').toLowerCase().includes(query) || (p.desc_en || '').toLowerCase().includes(query);
+                    const matchCn = (p.t_cn || '').toLowerCase().includes(query) || (p.desc_cn || '').toLowerCase().includes(query);
+                    const matchTh = (p.t_th || '').toLowerCase().includes(query) || (p.desc_th || '').toLowerCase().includes(query);
+                    if (!matchEn && !matchCn && !matchTh) {
+                        return false;
+                    }
+                }
+                return true;
+            });
+
+            renderCards(filtered);
+            updateMeta(filtered.length);
+        }
+
+        function renderCards(filtered) {
+            grid.innerHTML = '';
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="empty-state">
+                        <span class="empty-state-icon">🔍</span>
+                        <div class="empty-state-title">未找到匹配的项目 / No Matching Projects</div>
+                        <p style="margin-bottom: 15px; opacity: 0.85;">未能找到符合当前分类与搜索条件的应用，请尝试更换关键词。</p>
+                        <button class="empty-state-btn" onclick="resetFilters()">清空搜索并查看全部 / View All</button>
+                    </div>
+                `;
+                return;
             }
 
-            // Generate UUID like ID for QR code container
-            const qrId = `qr-${index}`;
+            filtered.forEach((p, index) => {
+                const card = document.createElement('div');
+                card.className = 'card';
+                card.style.borderColor = p.color + '40'; // 25% opacity border
 
-            // Card Header & Logic
-            const isLocal = p.is_local || false;
-            let statusBadge = isLocal ? `<div class="status-badge">LOCAL ONLY / 私有运行</div>` : '';
-            let btnText = isLocal ? 'CONTACT TO DEPLOY / 联系部署 / ติดต่อเรา' : 'LAUNCH / 立即启动 / เริ่มต้น';
-            let btnTarget = isLocal ? '_self' : '_blank';
-            let btnBg = p.color; // Always use project color
+                // Check for local icon overrides
+                let watermark = `<div class="bg-watermark">${p.icon}</div>`;
+                if (p.local_icon) {
+                    watermark = `<img src="${p.local_icon}" class="bg-image-watermark">`;
+                }
 
-            card.innerHTML = `
-            ${watermark}
-            ${statusBadge}
-            <div class="card-header">
-                <div class="qr-box" id="${qrId}"></div>
-                <div class="info-box">
-                    <div class="project-icon">${p.icon}</div>
-                    <div class="title-en" style="color: ${p.color}">${p.t_en}</div>
-                    <div class="title-cn">${p.t_cn}</div>
-                    <div class="title-th">${p.t_th}</div>
-                </div>
-            </div>
-            
-            <a href="${p.url}" target="${btnTarget}" class="launch-btn" style="background-color: ${btnBg}">
-                ${btnText}
-            </a>
-            
-            <div class="desc-box" style="border-left-color: ${p.color}">
-                <b>${p.desc_en}</b><br>
-                <span style="opacity:0.9">${p.desc_cn}</span><br>
-                <span style="opacity:0.8">${p.desc_th}</span>
-            </div>
-        `;
+                // Generate unique ID for QR container
+                const qrId = `qr-${index}-${Date.now()}`;
 
-            grid.appendChild(card);
+                const isLocal = p.is_local || false;
+                const statusBadge = isLocal ? `<div class="status-badge">LOCAL ONLY / 私有运行</div>` : '';
+                const btnText = isLocal ? 'CONTACT TO DEPLOY / 联系部署 / ติดต่อเรา' : 'LAUNCH / 立即启动 / เริ่มต้น';
+                const btnTarget = isLocal ? '_self' : '_blank';
+                const btnBg = p.color;
 
-            // Generate QR Code
-            new QRCode(document.getElementById(qrId), {
-                text: p.url,
-                width: 84,
-                height: 84,
-                colorDark: "#000000",
-                colorLight: "#ffffff",
-                correctLevel: QRCode.CorrectLevel.L
+                const catObj = categories.find(c => c.id === p.cat);
+                const catBadgeHtml = catObj ? `<span class="card-cat-badge">${catObj.icon} ${catObj.label_cn}</span>` : '';
+
+                card.innerHTML = `
+                    ${watermark}
+                    ${statusBadge}
+                    <div class="card-header">
+                        <div class="qr-box" id="${qrId}"></div>
+                        <div class="info-box">
+                            <div class="project-icon">${p.icon}</div>
+                            <div class="title-en" style="color: ${p.color}">${p.t_en}</div>
+                            <div class="title-cn">${p.t_cn}</div>
+                            <div class="title-th">${p.t_th}</div>
+                            ${catBadgeHtml}
+                        </div>
+                    </div>
+                    
+                    <a href="${p.url}" target="${btnTarget}" class="launch-btn" style="background-color: ${btnBg}">
+                        ${btnText}
+                    </a>
+                    
+                    <div class="desc-box" style="border-left-color: ${p.color}">
+                        <b>${p.desc_en}</b><br>
+                        <span style="opacity:0.9">${p.desc_cn}</span><br>
+                        <span style="opacity:0.8">${p.desc_th}</span>
+                    </div>
+                `;
+
+                grid.appendChild(card);
+
+                // Generate QR Code
+                new QRCode(document.getElementById(qrId), {
+                    text: p.url,
+                    width: 84,
+                    height: 84,
+                    colorDark: "#000000",
+                    colorLight: "#ffffff",
+                    correctLevel: QRCode.CorrectLevel.L
+                });
             });
+        }
+
+        // Event Listeners
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value.trim().toLowerCase();
+            clearSearchBtn.style.display = searchQuery ? 'flex' : 'none';
+            applyFilter();
         });
+
+        clearSearchBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            searchQuery = '';
+            clearSearchBtn.style.display = 'none';
+            searchInput.focus();
+            applyFilter();
+        });
+
+        liveOnlyBtn.addEventListener('click', () => {
+            liveOnly = !liveOnly;
+            liveOnlyBtn.classList.toggle('active', liveOnly);
+            applyFilter();
+        });
+
+        // Hash change support
+        window.addEventListener('hashchange', () => {
+            const h = window.location.hash.replace('#', '');
+            if (categories.some(c => c.id === h)) {
+                currentCategory = h;
+                renderCategoryTabs();
+                applyFilter();
+            }
+        });
+
+        // Initial render
+        renderCategoryTabs();
+        applyFilter();
     </script>
 
 </body>

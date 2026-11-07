@@ -173,6 +173,19 @@ st.markdown(f"""
         box-shadow: 0 6px 20px rgba(0,0,0,0.15);
     }}
 
+    
+    .card-cat-badge {
+        display: inline-block;
+        font-size: 0.74em;
+        padding: 2px 8px;
+        border-radius: 6px;
+        background: rgba(0, 0, 0, 0.05);
+        color: #666;
+        font-weight: 700;
+        margin-top: 6px;
+        letter-spacing: 0.2px;
+    }
+
     .desc-box {{
         background-color: rgba(245, 245, 245, 0.8);
         border-radius: 12px;
@@ -263,7 +276,7 @@ st.markdown("""
 # Projects Data
 projects = [
     {
-        "t_en": "Command Center", "t_cn": "战情指挥大屏", "t_th": "แดชบอร์ดควบคุม Command Center",
+        "cat": "quant", "t_en": "Command Center", "t_cn": "战情指挥大屏", "t_th": "แดชบอร์ดควบคุม Command Center",
         "desc_en": "Unified real-time dashboard monitoring Crypto, Forex, Precious Metals, Indices, and ETF bots. Features cyber radar charts, concentric cockpit health gauges, automated Yahoo Finance fetching, and multi-currency ledger tracking.",
         "desc_cn": "独立的智能机器人战情大屏。统一监控加密货币、外汇、贵金属、股指与 ETF 机器人，提供炫酷赛博雷达图、同心圆环健康仪表盘、自适应汇率及出入金账本管理。",
         "desc_th": "แดชบอร์ดศูนย์ควบคุมบอทเทรดรวมแบบเรียลไทม์ ติดตามพอร์ตคริปโต, Forex, โลหะมีค่า, ดัชนีหุ้น และ ETF พร้อมแสดงผลแผนภูมิต้นไม้, เกจวัดสุขภาพ 3 มิติ และระบบบันทึกบัญชีอัตโนมัติ",
@@ -271,7 +284,7 @@ projects = [
         "icon": "📡", "color": "#e056fd", "bg": "#FDF2F9"
     },
     {
-        "t_en": "SET Grid Bot", "t_cn": "证券网格交易 Bot", "t_th": "บอทแจ้งเตือนซื้อขายแบบ Grid",
+        "cat": "quant", "t_en": "SET Grid Bot", "t_cn": "证券网格交易 Bot", "t_th": "บอทแจ้งเตือนซื้อขายแบบ Grid",
         "desc_en": "Telegram bot for grid-style price monitoring on SET securities. Auto alerts for buy/sell/take-profit with pyramid sizing. Supports custom budget, trade recording & Excel import.",
         "desc_cn": "基于 Telegram 的证券网格交易监控机器人。自动推送买入/卖出/止盈信号，支持金字塔仓位管理、自定义预算、交易记录与 Excel 导入。",
         "desc_th": "บอท Telegram สำหรับติดตามราคาหลักทรัพย์ในตลาด SET แบบ Grid แจ้งเตือนซื้อ/ขาย/ทำกำไรอัตโนมัติ พร้อมระบบจัดการกระสุน, บันทึกการซื้อขาย และนำเข้าจาก Excel",
@@ -279,7 +292,7 @@ projects = [
         "icon": "📈", "color": "#0984e3", "bg": "#EBF5FB"
     },
     {
-        "t_en": "cTrader AI Grid Bot", "t_cn": "cTrader AI 智能外汇网格机器人", "t_th": "บอทเทรด Forex cTrader AI",
+        "cat": "quant", "t_en": "cTrader AI Grid Bot", "t_cn": "cTrader AI 智能外汇网格机器人", "t_th": "บอทเทรด Forex cTrader AI",
         "desc_en": "Bi-directional intelligent grid hedging for Forex (EUR/USD) with micro-lot support (0.01 lot) and leverage up to 1:500. Designed for small-capital robust arbitrage.",
         "desc_cn": "专为外汇市场（EUR/USD等）设计的智能双向对冲与轻量杠杆交易系统。支持0.01微型手起步，支持1:500高杠杆，低保证金稳健套利。",
         "desc_th": "ระบบเทรด Forex (EUR/USD) แบบ Grid อัจฉริยะสองทิศทาง รองรับ Micro-lots (0.01) เลเวอเรจสูงสุด 1:500 สำหรับทำกำไรส่วนต่างด้วยเงินทุนต่ำอย่างมั่นคง",
@@ -287,7 +300,7 @@ projects = [
         "icon": "💹", "color": "#2ecc71", "bg": "#EAF2F8"
     },
     {
-        "t_en": "Base Flash-Strike", "t_cn": "Base 闪电对冲套利", "t_th": "บอทจำลองทำกำไร Base Flash-Strike",
+        "cat": "quant", "t_en": "Base Flash-Strike", "t_cn": "Base 闪电对冲套利", "t_th": "บอทจำลองทำกำไร Base Flash-Strike",
         "desc_en": "High-velocity multi-DEX concentrated liquidity arbitrage engine on Base Mainnet. Integrates Aerodrome Slipstream, dynamic token discovery, and optimized smart contracts.",
         "desc_cn": "部署于 Base 主网的高性能多DEX集中流动性套利系统。支持 Aerodrome Slipstream、动态 Token 发现机制与定制的 Solidity 闪电贷智能合约。",
         "desc_th": "บอทจำลองและเทรด Arbitrage บนเครือข่าย Base ตรวจจับราคาส่วนต่างแบบ Real-time ระหว่าง Slipstream, Uniswap V3 และ V2 พร้อมยิงผ่านสัญญาอัจฉริยะ",
@@ -295,7 +308,7 @@ projects = [
         "icon": "🏹", "color": "#e74c3c", "bg": "#FDEDEC"
     },
     {
-        "t_en": "Crypto Auto-Bot", "t_cn": "加密货币自动交易 Bot", "t_th": "บอทเทรดคริปโตอัตโนมัติ",
+        "cat": "quant", "t_en": "Crypto Auto-Bot", "t_cn": "加密货币自动交易 Bot", "t_th": "บอทเทรดคริปโตอัตโนมัติ",
         "desc_en": "Automated trading engine for Binance TH (BTC/THB). Real-time price tracking via WebSockets, AI evaluation, and automated order execution. Features Telegram alerts and position management.",
         "desc_cn": "高效的加密货币自动交易引擎。通过 WebSockets 实时追踪价格，内置 AI 策略评估与订单执行，支持 Telegram 通知与仓位管理。",
         "desc_th": "เครื่องมือเทรดคริปโตอัตโนมัติสำหรับ Binance TH ติดตามราคาผ่าน WebSocket, ประเมินด้วย AI และส่งคำสั่งซื้อขายอัตโนมัติ พร้อมแจ้งเตือนผ่าน Telegram",
@@ -303,7 +316,7 @@ projects = [
         "icon": "⚡", "color": "#f39c12", "bg": "#FEF5E7"
     },
     {
-        "t_en": "cTrader AI Indices Grid Bot", "t_cn": "cTrader AI 智能股指网格机器人", "t_th": "บอทเทรดดัชนี cTrader AI",
+        "cat": "quant", "t_en": "cTrader AI Indices Grid Bot", "t_cn": "cTrader AI 智能股指网格机器人", "t_th": "บอทเทรดดัชนี cTrader AI",
         "desc_en": "cTrader-based index grid trading engine targeting US and European stock indices (NAS100, SPX500, US30). Implements ATR-based dynamic spacing, asymmetric hedge ratios, and spread protection.",
         "desc_cn": "基于 cTrader 的股指网格交易系统。专门针对纳指 (NAS100)、标普 (SPX500) 等主流指数，支持自适应 ATR 间距、动态对冲机制及暴跌断路保护。",
         "desc_th": "บอทเทรดดัชนี cTrader แบบ Grid มุ่งเน้นดัชนีหุ้นหลัก (NAS100, SPX500, US30) พร้อมระบบปรับระยะกริดอัตโนมัติตามความผันผวน (ATR) และการป้องกันค่าสเปรด",
@@ -311,7 +324,7 @@ projects = [
         "icon": "🏛️", "color": "#0abde3", "bg": "#EAF9FD"
     },
     {
-        "t_en": "cTrader AI Precious Metals Grid Bot", "t_cn": "cTrader AI 智能贵金属网格机器人", "t_th": "บอทเทรดโลหะมีค่า cTrader AI",
+        "cat": "quant", "t_en": "cTrader AI Precious Metals Grid Bot", "t_cn": "cTrader AI 智能贵金属网格机器人", "t_th": "บอทเทรดโลหะมีค่า cTrader AI",
         "desc_en": "cTrader-based precious metals trading system optimized for XAUUSD (Gold). Employs micro-lot precision, symmetry indicators, and a counter-hedge riposte engine to withstand high volatility.",
         "desc_cn": "基于 cTrader 的贵金属网格交易系统。针对黄金 (XAUUSD) 的高波动特性进行深度优化，利用微型仓位控制与双向对冲利刃引擎进行稳健套利。",
         "desc_th": "บอทเทรดโลหะมีค่า (ทองคำ XAUUSD) บน cTrader ออกแบบมาสำหรับรับมือกับความผันผวนสูง ด้วยการจัดการความเสี่ยงแบบ Micro-lots และบอทคู่อะล็อกสองทิศทาง",
@@ -319,7 +332,7 @@ projects = [
         "icon": "🪙", "color": "#e1b12c", "bg": "#FCF8E9"
     },
     {
-        "t_en": "DeFx-Quant Bot", "t_cn": "DeFx-Quant AI 链上量化对冲机器人", "t_th": "บอทเทรดคริปโตและ RWA DeFx-Quant",
+        "cat": "quant", "t_en": "DeFx-Quant Bot", "t_cn": "DeFx-Quant AI 链上量化对冲机器人", "t_th": "บอทเทรดคริปโตและ RWA DeFx-Quant",
         "desc_en": "Automated quantitative trading system on Robinhood Chain (Arbitrum L2). Features Brain-Spinal Cord-Shield architecture, AI-driven strategy switching (Gemini API), and O(1) microsecond risk protection for RWA and crypto assets.",
         "desc_cn": "运行于 Arbitrum L2/Robinhood Chain 的全自动量化套利系统。采用“大脑-脊髓-盾牌”三层架构，结合 Gemini AI 动态策略预测与微秒级风控保护。",
         "desc_th": "ระบบเทรดคริปโตและ RWA อัตโนมัติบน Robinhood Chain (Arbitrum L2) ด้วยสถาปัตยกรรม Brain-Spinal Cord-Shield พร้อม AI Gemini ประเมินกลยุทธ์และระบบป้องกันความเสี่ยง",
@@ -327,7 +340,7 @@ projects = [
         "icon": "🧬", "color": "#70a1ff", "bg": "#EAF2FF"
     },
     {
-        "t_en": "TalkMate", "t_cn": "智能外语对话", "t_th": "TalkMate (ทอล์คเมท)",
+        "cat": "ai_edu", "t_en": "TalkMate", "t_cn": "智能外语对话", "t_th": "TalkMate (ทอล์คเมท)",
         "desc_en": "AI-powered language learning platform. Practice Thai, Chinese, and English with an AI tutor. Connect with language exchange partners.",
         "desc_cn": "基于 AI 的外语学习平台：与 AI 导师练习泰语、汉语和英语。支持真人老师对接与语伴交流，即时沉浸式练习。",
         "desc_th": "แพลตฟอร์มเรียนภาษาด้วย AI ฝึกภาษาไทย จีน และอังกฤษกับติวเตอร์อัจฉริยะ พร้อมระบบจับคู่แลกเปลี่ยนภาษาแบบเรียลไทม์",
@@ -335,7 +348,7 @@ projects = [
         "icon": "🗣️", "color": "#6c5ce7", "bg": "#F5F3FF"
     },
     {
-        "t_en": "Grade 2 Writing I", "t_cn": "二年级上册写字表", "t_th": "ฝึกเขียนไทย เทอม 1",
+        "cat": "ai_edu", "t_en": "Grade 2 Writing I", "t_cn": "二年级上册写字表", "t_th": "ฝึกเขียนไทย เทอม 1",
         "desc_en": "Supportive digital writing practice for school students.",
         "desc_cn": "小学语文二年级上册电子写字表，随时随地练习笔画与发音。",
         "desc_th": "ตารางฝึกเขียนแบบดิจิทัลสำหรับนักเรียนประถม ฝึกฝนได้ทุกที่ทุกเวลา",
@@ -343,7 +356,7 @@ projects = [
         "icon": "✍️", "color": "#1abc9c", "bg": "#F0FFFE"
     },
     {
-        "t_en": "Grade 2 Writing II", "t_cn": "二年级下册写字表", "t_th": "ฝึกเขียนไทย เทอม 2",
+        "cat": "ai_edu", "t_en": "Grade 2 Writing II", "t_cn": "二年级下册写字表", "t_th": "ฝึกเขียนไทย เทอม 2",
         "desc_en": "Digital writing practice for Grade 2 (Term 2) students. Features stroke animation, pronunciation guide, and interactive quizzes.",
         "desc_cn": "小学语文二年级下册电子生字小助手，支持动态笔顺展示、标准朗读及课后小测试。",
         "desc_th": "ตารางฝึกเขียนอักษรจีนดิจิทัลสำหรับนักเรียนประถมปีที่ 2 (เทอม 2) พร้อมตัวอย่างการขีด, การออกเสียง และแบบทดสอบ",
@@ -351,7 +364,7 @@ projects = [
         "icon": "📖", "color": "#10ac84", "bg": "#EBFDF9"
     },
     {
-        "t_en": "AI Store Manager", "t_cn": "AI 连锁店长 (KDS)", "t_th": "ผู้จัดการร้าน AI",
+        "cat": "business", "t_en": "AI Store Manager", "t_cn": "AI 连锁店长 (KDS)", "t_th": "ผู้จัดการร้าน AI",
         "desc_en": "Independent AI shop manager with KDS tablet UI, AI polish & finance stats.",
         "desc_cn": "独立的 AI 门店管理助手：KDS 看板、AI 润色指令、实时 50/50 营收核算。",
         "desc_th": "ระบบจัดการร้านค้า AI อัจฉริยะ พร้อมหน้าจอ KDS, การขัดเกลาคำสั่ง และสรุปรายได้",
@@ -359,7 +372,7 @@ projects = [
         "icon": "👨‍🍳", "color": "#6c5ce7", "bg": "#F5F3FF"
     },
     {
-        "t_en": "Bar-POS-Lite", "t_cn": "Bar-POS-Lite 极简酒吧收银", "t_th": "ระบบจัดการบาร์ Bar-POS-Lite",
+        "cat": "business", "t_en": "Bar-POS-Lite", "t_cn": "Bar-POS-Lite 极简酒吧收银", "t_th": "ระบบจัดการบาร์ Bar-POS-Lite",
         "desc_en": "Lightweight touch-friendly Web POS for cocktail bars and craft pubs. Features Open Tabs, EMVCo PromptPay dynamic QR, inventory risk audit, and real-time Telegram sales alerts.",
         "desc_cn": "专为鸡尾酒吧、清吧、精酿酒馆打造的轻量触屏 Web POS。支持流动桌台挂单 (Open Tabs)、PromptPay 动态码收银、员工库存盘点与 Telegram 实时风控播报。",
         "desc_th": "ระบบ POS สำหรับบาร์ค็อกเทลและผับ รองรับระบบเปิดบิลโต๊ะ (Open Tabs), รับชำระผ่าน PromptPay QR ไดนามิก, ตรวจนับสต็อก และแจ้งเตือนยอดขายผ่าน Telegram แบบเรียลไทม์",
@@ -367,7 +380,7 @@ projects = [
         "icon": "🍸", "color": "#fd79a8", "bg": "#FDF2F7"
     },
     {
-        "t_en": "BOLAB Ledger", "t_cn": "BOLAB 智能账本", "t_th": "สมุดบัญชีอัจฉริยะ BOLAB",
+        "cat": "business", "t_en": "BOLAB Ledger", "t_cn": "BOLAB 智能账本", "t_th": "สมุดบัญชีอัจฉริยะ BOLAB",
         "desc_en": "Smart, lightweight, multi-dimensional web accounting platform. Features personal, shop, and shared modes, multi-currency support (THB, CNY, USD), Chart.js analytics, and Firebase cloud sync.",
         "desc_cn": "高效美观的多维度多币种记账平台。支持个人账本、实用小店与共享模式，提供 THB/CNY/USD 汇率核算、Chart.js 可视化报表与 Firebase 云端同步。",
         "desc_th": "แพลตฟอร์มบันทึกรายรับ-รายจ่ายอัจฉริยะแบบมิติหลากหลาย รองรับโหมดส่วนตัว ร้านค้า และโหมดแบ่งปัน (Shared) พร้อมคำนวณหลายสกุลเงิน (THB, CNY, USD) และกราฟวิเคราะห์ Chart.js",
@@ -375,7 +388,7 @@ projects = [
         "icon": "📒", "color": "#00b894", "bg": "#E8F8F5"
     },
     {
-        "t_en": "BOLAB CRM (In Dev)", "t_cn": "BOLAB CRM 客户档案 (开发中)", "t_th": "ระบบจัดการลูกค้า BOLAB CRM (กำลังพัฒนา)",
+        "cat": "business", "t_en": "BOLAB CRM (In Dev)", "t_cn": "BOLAB CRM 客户档案 (开发中)", "t_th": "ระบบจัดการลูกค้า BOLAB CRM (กำลังพัฒนา)",
         "desc_en": "[In Development] Trilingual (ZH/EN/TH) client dossier & business interaction CRM for cross-border enterprises in Thailand. Features instant multilingual search, business timeline, and multi-tenant isolation.",
         "desc_cn": "【开发中】专为泰国及中泰跨境出海企业打造的中英泰三语客户档案与业务管理系统。支持三语姓名秒搜、全周期业务往来时间轴与多租户数据隔离。",
         "desc_th": "[กำลังพัฒนา] ระบบจัดการฐานข้อมูลลูกค้าและประวัติการติดต่อ 3 ภาษา (ไทย/จีน/อังกฤษ) สำหรับธุรกิจในไทย รองรับการค้นหาอัจฉริยะและไทม์ไลน์ประวัติธุรกรรม",
@@ -383,7 +396,7 @@ projects = [
         "icon": "📇", "color": "#4834d4", "bg": "#F0EEFA"
     },
     {
-        "t_en": "BOLAB Market", "t_cn": "BOLAB 信任网络集市与社区团购", "t_th": "ตลาด BOLAB (ตลาดเครือข่ายความเชื่อมั่นและซื้อกลุ่ม)",
+        "cat": "business", "t_en": "BOLAB Market", "t_cn": "BOLAB 信任网络集市与社区团购", "t_th": "ตลาด BOLAB (ตลาดเครือข่ายความเชื่อมั่นและซื้อกลุ่ม)",
         "desc_en": "Private trust-network marketplace & community group-buy platform. Features 1-click personal store setup, custom seller pages, trust reviews, BOLAB Wallet, and optional lottery search tools.",
         "desc_cn": "基于信任网络的私域集市与社区团购平台。支持个人/微小商家一键开店、专属落地页、信用评价体系、BOLAB 钱包余额及辅助彩票搜号。",
         "desc_th": "แพลตฟอร์มตลาดเครือข่ายความเชื่อมั่นและซื้อกลุ่มชุมชน รองรับการเปิดร้านค้าส่วนตัว, หน้าเพจผู้ขายแบบกำหนดเอง, ระบบรีวิวเครดิต และเครื่องมือค้นหาเลขหวย",
@@ -391,7 +404,7 @@ projects = [
         "icon": "🛒", "color": "#ff7675", "bg": "#FDEDEC"
     },
     {
-        "t_en": "BOLAB Compare", "t_cn": "BOLAB Compare 泰国电商比价", "t_th": "ผู้ช่วยเปรียบเทียบราคา BOLAB Compare",
+        "cat": "life", "t_en": "BOLAB Compare", "t_cn": "BOLAB Compare 泰国电商比价", "t_th": "ผู้ช่วยเปรียบเทียบราคา BOLAB Compare",
         "desc_en": "Smart price comparison assistant for Thailand e-commerce. Aggregates Shopee, Lazada, TikTok Shop, and local merchants with instant lowest price tracking and coupon alerts.",
         "desc_cn": "泰国三大电商智能比价助手。一键聚合 Shopee、Lazada、TikTok Shop 及本地卖家商品，实时全网抓取最低价、领券提醒与价格走势。",
         "desc_th": "เครื่องมือเปรียบเทียบราคาสินค้าบน Shopee, Lazada และ TikTok Shop ในไทย ค้นหาราคาที่ถูกที่สุดพร้อมติดตามคูปองส่วนลดแบบเรียลไทม์",
@@ -399,7 +412,7 @@ projects = [
         "icon": "🏷️", "color": "#e17055", "bg": "#FDF3F0"
     },
     {
-        "t_en": "BOLAB Parcel", "t_cn": "BOLAB Parcel 泰国快递智能查询", "t_th": "ศูนย์รวมเช็คพัสดุไทย BOLAB Parcel",
+        "cat": "life", "t_en": "BOLAB Parcel", "t_cn": "BOLAB Parcel 泰国快递智能查询", "t_th": "ศูนย์รวมเช็คพัสดุไทย BOLAB Parcel",
         "desc_en": "Smart Thai parcel tracking hub covering 11 major couriers (Flash, EMS, KEX, J&T, SPX, LEX, etc.) with phone-bound auto lookup, smart tracking number detection, and barcode scanning.",
         "desc_cn": "泰国快递智能查询与包裹中心。覆盖 Flash、EMS、KEX、J&T、SPX、LEX 等 11 大主流快递，支持手机号免输一键查件、智能单号自动识别与面单扫码。",
         "desc_th": "ศูนย์รวมเช็คพัสดุด่วนครอบคลุม 11 ขนส่งชั้นนำในไทย (Flash, EMS, KEX, J&T, SPX ฯลฯ) ตรวจจับเลขอัตโนมัติและค้นหาพัสดุจากเบอร์โทรศัพท์ที่ผูกไว้",
@@ -407,7 +420,7 @@ projects = [
         "icon": "📦", "color": "#00cec9", "bg": "#EBFBFB"
     },
     {
-        "t_en": "BOLAB Creator Hub", "t_cn": "BOLAB Creator Hub 创作者导航", "t_th": "ศูนย์รวมครีเอเตอร์ BOLAB Creator Hub",
+        "cat": "culture", "t_en": "BOLAB Creator Hub", "t_cn": "BOLAB Creator Hub 创作者导航", "t_th": "ศูนย์รวมครีเอเตอร์ BOLAB Creator Hub",
         "desc_en": "Knowledge directory and navigation hub for creators and video makers in Thailand. Curates top creators, visa insights, AI technology, food, travel, and cross-border opportunities.",
         "desc_cn": "专为在泰创作者与自媒体打造的知识库与导航中心。收录优质博主、生活签证、AI 技术、美食旅游及跨境出海精选内容与合作对接。",
         "desc_th": "ศูนย์รวมครีเอเตอร์และคลังความรู้สำหรับ YouTuber, TikToker ในไทย ครอบคลุมการใช้ชีวิต วีซ่า เทคโนโลยี AI ท่องเที่ยว และโอกาสทางธุรกิจ",
@@ -415,7 +428,7 @@ projects = [
         "icon": "🎥", "color": "#d4af37", "bg": "#FBF8EC"
     },
     {
-        "t_en": "Zhou Yong Poetry Anthology", "t_cn": "一个人的诗经 · 周庸诗集", "t_th": "บทกวีคลาสสิก โจวยง (Zhou Yong Poetry)",
+        "cat": "culture", "t_en": "Zhou Yong Poetry Anthology", "t_cn": "一个人的诗经 · 周庸诗集", "t_th": "บทกวีคลาสสิก โจวยง (Zhou Yong Poetry)",
         "desc_en": "Digital poetry collection 'The Book of Songs of One' by Mr. Zhou Yong. Features classical Chinese poems, verses on overseas travels, nostalgic memories, and friendships. Optimized for seniors with large fonts, vertical/horizontal layout, and shareable cards.",
         "desc_cn": "周庸先生毕生诗词集粹《一个人的诗经》，汇聚平生心血，收录客海萍踪、故园情愫、四时清赏与酬唱知交等数百首真迹诗篇。支持大字号适老阅读、横竖排版切换与美图雅卡分享。",
         "desc_th": "รวมบทกวีคลาสสิกอันทรงคุณค่าโดยท่านอาจารย์โจวยง (Zhou Yong) 'คัมภีร์กวีของผู้เดียวดาย' รวบรวมบทกวีจีนดั้งเดิม การเดินทาง และมิตรภาพ ออกแบบเพื่อผู้สูงวัยด้วยตัวอักษรขนาดใหญ่และสลับแนวตั้ง-แนวนอน",
@@ -423,7 +436,7 @@ projects = [
         "icon": "📜", "color": "#b33939", "bg": "#FDFBF7"
     },
     {
-        "t_en": "Sanya Sunshine Art Troupe", "t_cn": "三亚阳光爱心艺术团 · 琼泰候鸟", "t_th": "คณะศิลปะซานย่า แสงตะวันและไออุ่น (Sanya Art Troupe)",
+        "cat": "culture", "t_en": "Sanya Sunshine Art Troupe", "t_cn": "三亚阳光爱心艺术团 · 琼泰候鸟", "t_th": "คณะศิลปะซานย่า แสงตะวันและไออุ่น (Sanya Art Troupe)",
         "desc_en": "Sanya Sunshine Art Troupe & Hua Hin Silver Health Club (Inaugural Issue). Celebrating the vibrant artistic spirit, lifestyle medicine practices, and dual-city retirement lifestyle between Sanya, Hainan and Hua Hin, Thailand.",
         "desc_cn": "三亚阳光爱心艺术团与华欣银发健康社（琼泰候鸟创刊号）。依托海南三亚候鸟高知圈层与泰国华欣小院慢养生活，呈现银发艺术风采、康养实践与中泰双城晚年生活纪实。",
         "desc_th": "คณะศิลปะและการแสดงผู้สูงวัยซานย่า-หัวหิน รวบรวมผลงานการแสดง สุขภาพบำบัด และเรื่องราวการใช้ชีวิตวัยเกษียณอันเปี่ยมสุขระหว่างซานย่า (ไหหลำ) และหัวหิน (ไทย)",
@@ -431,7 +444,7 @@ projects = [
         "icon": "🌴", "color": "#991B1B", "bg": "#FDF8F7"
     },
     {
-        "t_en": "Thai Gold", "t_cn": "泰国黄金 (私有)", "t_th": "ทองคำไทย",
+        "cat": "life", "t_en": "Thai Gold", "t_cn": "泰国黄金 (私有)", "t_th": "ทองคำไทย",
         "desc_en": "Professional monitoring of Thai gold market and FOREX rates. [Private Only]",
         "desc_cn": "实时监控泰国金价与汇率。该项目目前仅提供私有化部署测试。",
         "desc_th": "ติดตามราคาทองคำและอัตราแลกเปลี่ยน [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -439,7 +452,7 @@ projects = [
         "icon": "🥇", "color": "#f1c40f", "bg": "#FFFDF0"
     },
     {
-        "t_en": "Thai Lottery", "t_cn": "泰国彩票 (私有)", "t_th": "หวยไทย",
+        "cat": "life", "t_en": "Thai Lottery", "t_cn": "泰国彩票 (私有)", "t_th": "หวยไทย",
         "desc_en": "Advanced AI statistical model for lottery predictions. [Private]",
         "desc_cn": "基于历史大数据和 AI 算法的彩票预测工具。目前仅提供私有化部署。",
         "desc_th": "เครื่องมือทำนายเลขหวยด้วย AI [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -447,7 +460,7 @@ projects = [
         "icon": "🎰", "color": "#e74c3c", "bg": "#FFF0F0"
     },
     {
-        "t_en": "Tarot Spreads", "t_cn": "塔罗牌阵", "t_th": "ไพ่ยิปซี",
+        "cat": "ai_edu", "t_en": "Tarot Spreads", "t_cn": "塔罗牌阵", "t_th": "ไพ่ยิปซี",
         "desc_en": "Spiritual guidance via card spreads with live interpretation. [Commercial Project]",
         "desc_cn": "【付费项目】每日塔罗指引，真人解析，帮助您探索内心。先免费体验吧。",
         "desc_th": "เริ่มต้นวันใหม่ด้วยคำทำนาย ไพ่ยิปซีเพื่อค้นหาคำตอบและแนวทางชีวิต",
@@ -455,7 +468,7 @@ projects = [
         "icon": "🔮", "color": "#9b59b6", "bg": "#FAF5FF"
     },
     {
-        "t_en": "Thai FX Assistant", "t_cn": "泰铢汇率助手", "t_th": "ผู้ช่วยอัตราแลกเปลี่ยน",
+        "cat": "life", "t_en": "Thai FX Assistant", "t_cn": "泰铢汇率助手", "t_th": "ผู้ช่วยอัตราแลกเปลี่ยน",
         "desc_en": "Intelligent LINE assistant for exchange rates. Command 'Rate'.",
         "desc_cn": "泰铢汇率 AI 智导。在 LINE 中发送指令“汇率”即可获取实时兑换行情。",
         "desc_th": "ผู้ช่วยอัจฉริยะด้านอัตราแลกเปลี่ยน พิมพ์คำสั่ง 'Rate' เพื่อตรวจสอบราคาแบบทันที",
@@ -463,7 +476,7 @@ projects = [
         "icon": "🤖", "color": "#2980b9", "bg": "#F0F8FF"
     },
     {
-        "t_en": "PP-Pay Business", "t_cn": "PromptPay 商业收银", "t_th": "ระบบ PromptPay รับชำระ",
+        "cat": "business", "t_en": "PP-Pay Business", "t_cn": "PromptPay 商业收银", "t_th": "ระบบ PromptPay รับชำระ",
         "desc_en": "Custom amount collection tool with automatic slip verification.",
         "desc_cn": "【付费项目】支持自定义金额的 PromptPay 收款工具，内置回执自动核验功能。",
         "desc_th": "เครื่องมือรับชำระเงินที่กำหนดราคาได้เอง พร้อมระบบตรวจสอบสลิปอัตโนมัติ",
@@ -472,7 +485,7 @@ projects = [
         "local_icon": "PromptPay.png"
     },
     {
-        "t_en": "Visa Butler", "t_cn": "智能签证管家", "t_th": "ผู้ช่วยขอวีซ่าอัจฉริยะ",
+        "cat": "life", "t_en": "Visa Butler", "t_cn": "智能签证管家", "t_th": "ผู้ช่วยขอวีซ่าอัจฉริยะ",
         "desc_en": "Smart alerts for Passport expiry, Visa renewals, and 90-day reporting.",
         "desc_cn": "签证与护照管家：提供护照过期、签证续签及 90 天报到自动预警提醒。",
         "desc_th": "ระบบแจ้งเตือนอัจฉริยะสำหรับพาสปอร์ต, ต่ออายุวีซ่า และรายงานตัว 90 วัน",
@@ -480,7 +493,7 @@ projects = [
         "icon": "🛂", "color": "#8e44ad", "bg": "#F5EEF8"
     },
     {
-        "t_en": "Form Wizard", "t_cn": "智能表单向导 (私有)", "t_th": "ตัวช่วยสร้างแบบฟอร์ม",
+        "cat": "life", "t_en": "Form Wizard", "t_cn": "智能表单向导 (私有)", "t_th": "ตัวช่วยสร้างแบบฟอร์ม",
         "desc_en": "Smart form generator for any purpose. [Private Only]",
         "desc_cn": "万能智能表单生成器。该项目目前仅提供私有化部署测试。",
         "desc_th": "เครื่องมือสร้างแบบฟอร์มอัจฉริยะ [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -488,7 +501,7 @@ projects = [
         "icon": "📝", "color": "#16a085", "bg": "#E8F8F5"
     },
     {
-        "t_en": "Amulet Monitor Pro", "t_cn": "佛牌监控 (AI 专业版)", "t_th": "Amulet Monitor Pro (AI)",
+        "cat": "ai_edu", "t_en": "Amulet Monitor Pro", "t_cn": "佛牌监控 (AI 专业版)", "t_th": "Amulet Monitor Pro (AI)",
         "desc_en": "Advanced AI tracking with Gemini Pro. Professional dashboard & Telegram alerts.",
         "desc_cn": "基于 Gemini Pro AI 的专业佛牌监控系统。提供个人专属面板与实时推送。",
         "desc_th": "ระบบติดตามพระเครื่องอัจฉริยะด้วย AI Gemini Pro พร้อมแดชบอร์ดส่วนตัวและแจ้งเตือนผ่าน Telegram",
@@ -496,7 +509,7 @@ projects = [
         "icon": "🛡️", "color": "#d35400", "bg": "#FDF2E9"
     },
     {
-        "t_en": "PP-Pay Global", "t_cn": "全球聚合支付 (私有)", "t_th": "ระบบรวมการชำระเงินทั่วโลก",
+        "cat": "business", "t_en": "PP-Pay Global", "t_cn": "全球聚合支付 (私有)", "t_th": "ระบบรวมการชำระเงินทั่วโลก",
         "desc_en": "Enterprise payment gateway middleware. [Private Only]",
         "desc_cn": "企业级聚合支付中台。该项目目前暂停公共访问，仅供私有测试。",
         "desc_th": "ระบบรวมการชำระเงินระดับองค์กร [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -504,7 +517,7 @@ projects = [
         "icon": "🌐", "color": "#2c3e50", "bg": "#ECF0F1"
     },
     {
-        "t_en": "MyAI Local Chat", "t_cn": "本地 AI 聊天机器人", "t_th": "แชทบอท AI ท้องถิ่น",
+        "cat": "ai_edu", "t_en": "MyAI Local Chat", "t_cn": "本地 AI 聊天机器人", "t_th": "แชทบอท AI ท้องถิ่น",
         "desc_en": "Private AI assistant using LM Studio models and local Whisper voice transcription.",
         "desc_cn": "私有化 AI 助手，基于 LM Studio 本地模型，支持语音转文字与多语种交互。",
         "desc_th": "ผู้ช่วย AI ส่วนตัวโดยใช้โมเดล LM Studio และการถอดเสียง Whisper ท้องถิ่น",
@@ -512,7 +525,7 @@ projects = [
         "icon": "🛸", "color": "#6c5ce7", "bg": "#EBEDEF"
     },
     {
-        "t_en": "LINE Accounting Bot", "t_cn": "LINE 记账机器人 (私有)", "t_th": "บอทบัญชี LINE",
+        "cat": "life", "t_en": "LINE Accounting Bot", "t_cn": "LINE 记账机器人 (私有)", "t_th": "บอทบัญชี LINE",
         "desc_en": "Private accounting bot for groups with Google Sheets sync. [Private Only]",
         "desc_cn": "基于 LINE 群组的私有记账机器人。该项目目前仅供私有化演示。",
         "desc_th": "บอทบัญชีส่วนตัวในกลุ่ม LINE [สำหรับการติดตั้งส่วนตัวเท่านั้น]",
@@ -520,7 +533,7 @@ projects = [
         "icon": "📊", "color": "#00b900", "bg": "#ECF0F1"
     },
     {
-        "t_en": "QR Menu", "t_cn": "扫码点单系统 (私有)", "t_th": "ระบบสั่งอาหาร QR",
+        "cat": "business", "t_en": "QR Menu", "t_cn": "扫码点单系统 (私有)", "t_th": "ระบบสั่งอาหาร QR",
         "desc_en": "Digital QR code menu and ordering system for restaurants. [Private Only]",
         "desc_cn": "专业餐饮扫码点单系统。目前仅供私有化部署演示。",
         "desc_th": "ระบบสั่งอาหารผ่าน QR Code สำหรับร้านอาหาร รองรับหลายสาขา พร้อมระบบจัดการออเดอร์",
@@ -529,10 +542,62 @@ projects = [
     }
 ]
 
+# --- CATEGORY & SEARCH CONTROLS ---
+cat_labels = {
+    "all": ("🌟 全部应用 / All Projects", len(projects)),
+    "quant": ("📈 量化交易 / Quant & Trading", len([p for p in projects if p.get("cat") == "quant"])),
+    "business": ("💼 商业收银 / Business & POS", len([p for p in projects if p.get("cat") == "business"])),
+    "life": ("🇹🇭 生活实用 / Life & Tools", len([p for p in projects if p.get("cat") == "life"])),
+    "culture": ("📜 文化展馆 / Culture & Showcase", len([p for p in projects if p.get("cat") == "culture"])),
+    "ai_edu": ("🤖 AI 与智趣 / AI & Learning", len([p for p in projects if p.get("cat") == "ai_edu"]))
+}
+
+cat_col, search_col, live_col = st.columns([2.5, 2.5, 1.2])
+
+with cat_col:
+    selected_cat = st.selectbox(
+        "分类导航 / Category",
+        options=list(cat_labels.keys()),
+        format_func=lambda k: f"{cat_labels[k][0]} ({cat_labels[k][1]})"
+    )
+
+with search_col:
+    search_query = st.text_input(
+        "搜索项目 / Search",
+        placeholder="搜索名称、关键词 (如: 诗集, 量化, POS, 泰铢...)"
+    ).strip().lower()
+
+with live_col:
+    st.write("") # vertical spacing
+    live_only = st.checkbox("🌐 仅看公开 / Live", value=False)
+
+# Filtering logic
+filtered_projects = []
+for p in projects:
+    if selected_cat != "all" and p.get("cat") != selected_cat:
+        continue
+    if live_only and p.get("is_local", False):
+        continue
+    if search_query:
+        match_str = f"{p['t_en']} {p['t_cn']} {p['t_th']} {p['desc_en']} {p['desc_cn']}".lower()
+        if search_query not in match_str:
+            continue
+    filtered_projects.append(p)
+
+st.markdown(
+    f"<div style='color: rgba(255,255,255,0.7); margin-bottom: 25px; font-size: 0.9em;'>"
+    f"共 <b>{len(projects)}</b> 个项目 · 当前展示 <b>{len(filtered_projects)}</b> 个"
+    f"</div>",
+    unsafe_allow_html=True
+)
+
+if not filtered_projects:
+    st.info("未找到匹配的项目。请尝试切换分类或更换搜索关键词。 / No matching projects found.")
+
 # Grid Layout
 cols = st.columns(2)
 
-for i, p in enumerate(projects):
+for i, p in enumerate(filtered_projects):
     col = cols[i % 2]
     with col:
         qr_b64 = pil_to_base64(QRGenerator.generate(p['url']))
@@ -557,6 +622,9 @@ for i, p in enumerate(projects):
             btn_link = "#contact-footer"
             btn_style = "background-color: #555; cursor: default;"
 
+        cat_title = cat_labels.get(p.get("cat", ""), ("", 0))[0].split("/")[0].strip()
+        cat_badge = f'<div class="card-cat-badge">{cat_title}</div>' if cat_title else ""
+
         html_content = (
             f'<div class="html-card" style="background: rgba(255,255,255,0.82);">{watermark_html}{status_html}'
             f'<div class="card-header">'
@@ -566,8 +634,9 @@ for i, p in enumerate(projects):
             f'<div style="color:{p["color"]}; font-weight:900; font-size:1.4em; line-height:1.2;">{p["t_en"]}</div>'
             f'<div style="color:#222; font-weight:700; font-size:1.1em; line-height:1.3;">{p["t_cn"]}</div>'
             f'<div style="color:#666; font-weight:400; font-size:0.9em;">{p["t_th"]}</div>'
+            f'{cat_badge}'
             f'</div></div>'
-            f'<a href="{btn_link}" target="_self" class="launch-btn" style="{btn_style}">'
+            f'<a href="{btn_link}" target="_blank" class="launch-btn" style="{btn_style}">'
             f'{btn_text}</a>'
             f'<div class="desc-box" style="border-left-color: {p["color"]};">'
             f'<b>{p["desc_en"]}</b><br>'

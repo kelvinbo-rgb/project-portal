@@ -508,21 +508,50 @@
         .tab-btn {
             background: rgba(255, 255, 255, 0.08);
             border: 1px solid rgba(255, 255, 255, 0.16);
-            color: rgba(255, 255, 255, 0.82);
-            padding: 9px 16px;
-            border-radius: 50px;
+            color: rgba(255, 255, 255, 0.85);
+            padding: 8px 14px;
+            border-radius: 18px;
             cursor: pointer;
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             font-family: inherit;
             font-weight: 700;
             display: inline-flex;
             align-items: center;
-            gap: 7px;
+            gap: 8px;
             white-space: nowrap;
             transition: all 0.25s ease;
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
             user-select: none;
+        }
+
+        .tab-icon {
+            font-size: 1.25em;
+            line-height: 1;
+        }
+
+        .tab-text-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            line-height: 1.2;
+            text-align: left;
+        }
+
+        .tab-main {
+            font-size: 0.92em;
+            font-weight: 700;
+        }
+
+        .tab-sub {
+            font-size: 0.72em;
+            font-weight: 400;
+            opacity: 0.78;
+            margin-top: 2px;
+        }
+
+        .tab-btn.active .tab-sub {
+            opacity: 0.95;
         }
 
         .tab-btn:hover {
@@ -694,13 +723,13 @@
             <div class="search-filter-row">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="searchInput" placeholder="搜索应用名称、关键词或功能 (如: 诗集, 量化, POS, 泰铢, 比价...)" autocomplete="off">
-                    <button id="clearSearchBtn" class="clear-search-btn" title="清空搜索" style="display: none;">✕</button>
+                    <input type="text" id="searchInput" placeholder="Search / 搜索名称关键词 / ค้นหาแอป (e.g. Read It, POS, Quant, 诗集...)" autocomplete="off">
+                    <button id="clearSearchBtn" class="clear-search-btn" title="Clear / 清空 / ล้าง" style="display: none;">✕</button>
                 </div>
                 <div class="quick-filter-group">
-                    <button id="liveOnlyBtn" class="filter-toggle-btn" title="只查看已上线并可直接访问的项目">
+                    <button id="liveOnlyBtn" class="filter-toggle-btn" title="Show live public apps only / 仅查看已上线可公开访问的应用 / แสดงเฉพาะแอปที่เปิดใช้งานจริง">
                         <span>🌐</span>
-                        <span>仅看公开体验 / Live</span>
+                        <span>Live Only · 仅看公开 · ออนไลน์</span>
                     </button>
                 </div>
             </div>
@@ -1074,12 +1103,12 @@
         ];
 
         const categories = [
-            { id: 'all', icon: '🌟', label_cn: '全部应用', label_en: 'All Projects', label_th: 'ทั้งหมด' },
-            { id: 'quant', icon: '📈', label_cn: '量化交易', label_en: 'Quant & Bots', label_th: 'บอทเทรด' },
-            { id: 'business', icon: '💼', label_cn: '商业收银', label_en: 'Business & POS', label_th: 'ธุรกิจ & POS' },
-            { id: 'life', icon: '🇹🇭', label_cn: '生活实用', label_en: 'Life & Tools', label_th: 'ใช้ชีวิตในไทย' },
-            { id: 'culture', icon: '📜', label_cn: '文化展馆', label_en: 'Culture & Showcase', label_th: 'วัฒนธรรม' },
-            { id: 'ai_edu', icon: '🤖', label_cn: 'AI 与智趣', label_en: 'AI & Learning', label_th: 'AI & เรียนรู้' }
+            { id: 'all', icon: '🌟', label_en: 'All', label_cn: '全部应用', label_th: 'ทั้งหมด' },
+            { id: 'quant', icon: '📈', label_en: 'Quant', label_cn: '量化交易', label_th: 'บอทเทรด' },
+            { id: 'business', icon: '💼', label_en: 'Business', label_cn: '商业收银', label_th: 'ธุรกิจ & POS' },
+            { id: 'life', icon: '🇹🇭', label_en: 'Life', label_cn: '生活实用', label_th: 'ใช้ชีวิตในไทย' },
+            { id: 'culture', icon: '📜', label_en: 'Culture', label_cn: '文化展馆', label_th: 'วัฒนธรรม' },
+            { id: 'ai_edu', icon: '🤖', label_en: 'AI & Edu', label_cn: 'AI 与智趣', label_th: 'AI & เรียนรู้' }
         ];
 
         // State variables
@@ -1109,8 +1138,15 @@
                 
                 const btn = document.createElement('button');
                 btn.className = `tab-btn ${cat.id === currentCategory ? 'active' : ''}`;
-                btn.innerHTML = `${cat.icon} <span>${cat.label_cn}</span> <span class="tab-count">${count}</span>`;
-                btn.title = `${cat.label_en} / ${cat.label_th}`;
+                btn.innerHTML = `
+                    <span class="tab-icon">${cat.icon}</span>
+                    <span class="tab-text-wrap">
+                        <span class="tab-main">${cat.label_en} · ${cat.label_cn}</span>
+                        <span class="tab-sub">${cat.label_th}</span>
+                    </span>
+                    <span class="tab-count">${count}</span>
+                `;
+                btn.title = `${cat.label_en} / ${cat.label_cn} / ${cat.label_th}`;
                 btn.addEventListener('click', () => {
                     if (currentCategory === cat.id) return;
                     currentCategory = cat.id;
@@ -1133,20 +1169,20 @@
         }
 
         function updateMeta(displayedCount) {
-            let html = `<span>共 <b>${projects.length}</b> 个项目 · 当前展示 <b>${displayedCount}</b> 个</span>`;
+            let html = `<span>Showing <b>${displayedCount}</b> of <b>${projects.length}</b> · 当前展示 <b>${displayedCount}</b> / <b>${projects.length}</b> · แสดง <b>${displayedCount}</b> / <b>${projects.length}</b></span>`;
             const conditions = [];
             if (currentCategory !== 'all') {
                 const curCat = categories.find(c => c.id === currentCategory);
-                if (curCat) conditions.push(`${curCat.icon} ${curCat.label_cn}`);
+                if (curCat) conditions.push(`${curCat.icon} ${curCat.label_en} · ${curCat.label_cn} · ${curCat.label_th}`);
             }
             if (liveOnly) {
-                conditions.push(`🌐 仅看公开体验`);
+                conditions.push(`🌐 Live Only · 仅看公开 · ออนไลน์`);
             }
             if (searchQuery) {
-                conditions.push(`包含关键词 “${escapeHtml(searchQuery)}”`);
+                conditions.push(`🔍 "${escapeHtml(searchQuery)}"`);
             }
             if (conditions.length > 0) {
-                html += `<span>当前筛选: <b>${conditions.join(' + ')}</b> <a class="reset-link" onclick="resetFilters()">重置筛选</a></span>`;
+                html += `<span>Filters / 筛选 / ตัวกรอง: <b>${conditions.join(' + ')}</b> <a class="reset-link" onclick="resetFilters()">Reset / 重置 / รีเซ็ต</a></span>`;
             }
             resultsMeta.innerHTML = html;
         }
@@ -1197,9 +1233,13 @@
                 grid.innerHTML = `
                     <div class="empty-state">
                         <span class="empty-state-icon">🔍</span>
-                        <div class="empty-state-title">未找到匹配的项目 / No Matching Projects</div>
-                        <p style="margin-bottom: 15px; opacity: 0.85;">未能找到符合当前分类与搜索条件的应用，请尝试更换关键词。</p>
-                        <button class="empty-state-btn" onclick="resetFilters()">清空搜索并查看全部 / View All</button>
+                        <div class="empty-state-title">No Matching Projects · 未找到匹配的项目 · ไม่พบโปรเจกต์ที่ตรงกัน</div>
+                        <p style="margin-bottom: 15px; opacity: 0.85; line-height: 1.7;">
+                            Try switching categories, disabling "Live Only", or changing keywords.<br>
+                            请尝试切换分类、关闭“仅看公开”开关或更换搜索关键词。<br>
+                            ลองเปลี่ยนหมวดหมู่ ปิดตัวกรองออนไลน์ หรือใช้คำค้นหาอื่น
+                        </p>
+                        <button class="empty-state-btn" onclick="resetFilters()">Reset &amp; View All · 重置筛选查看全部 · รีเซ็ตและดูทั้งหมด</button>
                     </div>
                 `;
                 return;
@@ -1226,7 +1266,7 @@
                 const btnBg = p.color;
 
                 const catObj = categories.find(c => c.id === p.cat);
-                const catBadgeHtml = catObj ? `<span class="card-cat-badge">${catObj.icon} ${catObj.label_cn}</span>` : '';
+                const catBadgeHtml = catObj ? `<span class="card-cat-badge">${catObj.icon} ${catObj.label_en} · ${catObj.label_cn} · ${catObj.label_th}</span>` : '';
 
                 card.innerHTML = `
                     ${watermark}

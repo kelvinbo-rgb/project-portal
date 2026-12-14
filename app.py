@@ -576,32 +576,32 @@ projects = [
 
 # --- CATEGORY & SEARCH CONTROLS ---
 cat_labels = {
-    "all": ("🌟 全部应用 / All Projects", len(projects)),
-    "quant": ("📈 量化交易 / Quant & Trading", len([p for p in projects if p.get("cat") == "quant"])),
-    "business": ("💼 商业收银 / Business & POS", len([p for p in projects if p.get("cat") == "business"])),
-    "life": ("🇹🇭 生活实用 / Life & Tools", len([p for p in projects if p.get("cat") == "life"])),
-    "culture": ("📜 文化展馆 / Culture & Showcase", len([p for p in projects if p.get("cat") == "culture"])),
-    "ai_edu": ("🤖 AI 与智趣 / AI & Learning", len([p for p in projects if p.get("cat") == "ai_edu"]))
+    "all": ("🌟 All · 全部应用 · ทั้งหมด", len(projects)),
+    "quant": ("📈 Quant · 量化交易 · บอทเทรด", len([p for p in projects if p.get("cat") == "quant"])),
+    "business": ("💼 Business · 商业收银 · ธุรกิจ & POS", len([p for p in projects if p.get("cat") == "business"])),
+    "life": ("🇹🇭 Life · 生活实用 · ใช้ชีวิตในไทย", len([p for p in projects if p.get("cat") == "life"])),
+    "culture": ("📜 Culture · 文化展馆 · วัฒนธรรม", len([p for p in projects if p.get("cat") == "culture"])),
+    "ai_edu": ("🤖 AI & Edu · AI 与智趣 · AI & เรียนรู้", len([p for p in projects if p.get("cat") == "ai_edu"]))
 }
 
-cat_col, search_col, live_col = st.columns([2.5, 2.5, 1.2])
+cat_col, search_col, live_col = st.columns([2.5, 2.5, 1.4])
 
 with cat_col:
     selected_cat = st.selectbox(
-        "分类导航 / Category",
+        "Category · 分类导航 · หมวดหมู่",
         options=list(cat_labels.keys()),
         format_func=lambda k: f"{cat_labels[k][0]} ({cat_labels[k][1]})"
     )
 
 with search_col:
     search_query = st.text_input(
-        "搜索项目 / Search",
-        placeholder="搜索名称、关键词 (如: 诗集, 量化, POS, 泰铢...)"
+        "Search · 搜索项目 · ค้นหา",
+        placeholder="Search / 搜索关键词 / ค้นหา (Read It, POS, Quant...)"
     ).strip().lower()
 
 with live_col:
     st.write("") # vertical spacing
-    live_only = st.checkbox("🌐 仅看公开 / Live", value=False)
+    live_only = st.checkbox("🌐 Live Only · 仅看公开 · ออนไลน์", value=False)
 
 # Filtering logic
 filtered_projects = []
@@ -611,20 +611,20 @@ for p in projects:
     if live_only and p.get("is_local", False):
         continue
     if search_query:
-        match_str = f"{p['t_en']} {p['t_cn']} {p['t_th']} {p['desc_en']} {p['desc_cn']}".lower()
+        match_str = f"{p['t_en']} {p['t_cn']} {p['t_th']} {p['desc_en']} {p['desc_cn']} {p['desc_th']}".lower()
         if search_query not in match_str:
             continue
     filtered_projects.append(p)
 
 st.markdown(
     f"<div style='color: rgba(255,255,255,0.7); margin-bottom: 25px; font-size: 0.9em;'>"
-    f"共 <b>{len(projects)}</b> 个项目 · 当前展示 <b>{len(filtered_projects)}</b> 个"
+    f"Showing <b>{len(filtered_projects)}</b> / <b>{len(projects)}</b> · 当前展示 <b>{len(filtered_projects)}</b> / <b>{len(projects)}</b> · แสดง <b>{len(filtered_projects)}</b> / <b>{len(projects)}</b>"
     f"</div>",
     unsafe_allow_html=True
 )
 
 if not filtered_projects:
-    st.info("未找到匹配的项目。请尝试切换分类或更换搜索关键词。 / No matching projects found.")
+    st.info("No matching projects found. / 未找到匹配的项目，请尝试切换分类或关闭“仅看公开”。 / ไม่พบโปรเจกต์ที่ตรงกัน")
 
 # Grid Layout
 cols = st.columns(2)
@@ -654,7 +654,7 @@ for i, p in enumerate(filtered_projects):
             btn_link = "#contact-footer"
             btn_style = "background-color: #555; cursor: default;"
 
-        cat_title = cat_labels.get(p.get("cat", ""), ("", 0))[0].split("/")[0].strip()
+        cat_title = cat_labels.get(p.get("cat", ""), ("", 0))[0]
         cat_badge = f'<div class="card-cat-badge">{cat_title}</div>' if cat_title else ""
 
         html_content = (

@@ -476,6 +476,14 @@ projects = [
         "icon": "🌴", "color": "#991B1B", "bg": "#FDF8F7"
     },
     {
+        "cat": "culture", "t_en": "AI Music Video Studio", "t_cn": "AI 数字人演唱 MV 制作", "t_th": "สตูดิโอสร้าง MV เพลงด้วย AI",
+        "desc_en": "[Active · Internal Workspace] AI music video pipeline driven by multi-angle portrait photos with locked identity and camera motion, paired with a free CPU-only Colab dual-master script (32s beat-synced landscape + full 16:9 / 9:16 uncropped masters) and trilingual social publishing. Completed 9 solo theme songs + 1 family MV (HONG). Stack: Gemini, Veo, FFmpeg, Colab (CPU), Drive.",
+        "desc_cn": "【持续更新 · 内部工作区】基于真人多角度底照生成锁定人脸与运镜的 AI 音乐 MV 流水线，搭配免费 CPU-only Colab 双母版脚本（一键直出 32s 卡点横屏 + 完整 16:9 / 9:16 零裁边母带）及中英泰三语社媒发布。已完成 9 首个人主题曲 + 1 首家庭日常 MV（HONG）。工具栈：Gemini、Veo、FFmpeg、Colab (CPU)、Drive。",
+        "desc_th": "[กำลังดำเนินการ · เวิร์กสเปซภายใน] ไปป์ไลน์สร้าง MV เพลงด้วย AI จากภาพบุคคลหลายมุมมอง ล็อกใบหน้าและมุมกล้อง พร้อมสคริปต์ Colab (CPU) ฟรีสำหรับสร้างมาสเตอร์คู่ (32 วินาทีตัดต่อตามจังหวะ + 16:9 / 9:16 เต็มเพลง) สร้างแล้ว 9 เพลงเดี่ยว + 1 MV ครอบครัว (HONG) ด้วย Gemini, Veo, FFmpeg, Colab และ Drive",
+        "url": "#", "is_local": True,
+        "icon": "🎬", "color": "#c026d3", "bg": "#FDF4FF"
+    },
+    {
         "cat": "life", "t_en": "Thai Gold", "t_cn": "泰国黄金 (私有)", "t_th": "ทองคำไทย",
         "desc_en": "Professional monitoring of Thai gold market and FOREX rates. [Private Only]",
         "desc_cn": "实时监控泰国金价与汇率。该项目目前仅提供私有化部署测试。",
@@ -736,7 +744,15 @@ with c2:
 
 with c3:
     st.markdown("<div class='contact-label'>📧 Email</div>", unsafe_allow_html=True)
-    st.markdown("<div style='text-align: center; margin-top: 30px;'><a href='mailto:kelvinbo@gmail.com' class='email-link'>kelvinbo@gmail.com</a><br><a href='mailto:kelvinbo@outlook.com' class='email-link'>kelvinbo@outlook.com</a></div>", unsafe_allow_html=True)
+    st.markdown(
+        "<div style='text-align: center; margin-top: 20px; line-height: 1.7;'>"
+        "<div style='font-size: 0.8em; color: rgba(255,255,255,0.65);'>Technical Support / 技术支持 / ฝ่ายเทคนิค</div>"
+        "<a href='mailto:support@bolab.online' class='email-link'>support@bolab.online</a><br>"
+        "<div style='font-size: 0.8em; color: rgba(255,255,255,0.65); margin-top: 8px;'>Business Inquiries / 商务合作 / ติดต่องาน</div>"
+        "<a href='mailto:business@bolab.online' class='email-link'>business@bolab.online</a>"
+        "</div>",
+        unsafe_allow_html=True
+    )
 
 st.markdown("""
 <br><br>

@@ -489,14 +489,23 @@
             box-shadow: 0 4px 15px rgba(16, 172, 132, 0.4);
         }
 
+        .filter-toggle-btn.active-all {
+            background: var(--primary-gradient);
+            background-size: 200% auto;
+            border-color: transparent;
+            color: #ffffff;
+            box-shadow: 0 4px 18px rgba(233, 69, 96, 0.45);
+        }
+
         /* Category Tabs Bar */
         .category-tabs {
             display: flex;
             gap: 8px;
             overflow-x: auto;
             padding: 4px 2px 8px 2px;
-            flex-wrap: wrap;
+            flex-wrap: nowrap;
             justify-content: center;
+            -webkit-overflow-scrolling: touch;
             scrollbar-width: none;
             -ms-overflow-style: none;
         }
@@ -509,16 +518,17 @@
             background: rgba(255, 255, 255, 0.08);
             border: 1px solid rgba(255, 255, 255, 0.16);
             color: rgba(255, 255, 255, 0.85);
-            padding: 8px 14px;
+            padding: 7px 13px;
             border-radius: 18px;
             cursor: pointer;
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             font-family: inherit;
             font-weight: 700;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
             white-space: nowrap;
+            flex-shrink: 0;
             transition: all 0.25s ease;
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
@@ -727,6 +737,11 @@
                     <button id="clearSearchBtn" class="clear-search-btn" title="Clear / 清空 / ล้าง" style="display: none;">✕</button>
                 </div>
                 <div class="quick-filter-group">
+                    <button id="allTabBtn" class="filter-toggle-btn active-all" title="All Projects / 全部应用 / ทั้งหมด">
+                        <span>🌟</span>
+                        <span>All · 全部 · ทั้งหมด</span>
+                        <span class="tab-count" id="allCount">0</span>
+                    </button>
                     <button id="liveOnlyBtn" class="filter-toggle-btn" title="Show live public apps only / 仅查看已上线可公开访问的应用 / แสดงเฉพาะแอปที่เปิดใช้งานจริง">
                         <span>🌐</span>
                         <span>Live Only · 仅看公开 · ออนไลน์</span>
@@ -1007,9 +1022,9 @@
             },
             {
                 cat: "culture", t_en: "AI Music Video Studio", t_cn: "AI 数字人演唱 MV 制作", t_th: "สตูดิโอสร้าง MV เพลงด้วย AI",
-                desc_en: "[Active · Internal Workspace] AI music video pipeline driven by multi-angle portrait photos with locked identity and camera motion, paired with a free CPU-only Colab dual-master script (32s beat-synced landscape + full 16:9 / 9:16 uncropped masters) and trilingual social publishing. Completed 9 solo theme songs + 1 family MV (HONG). Stack: Gemini, Veo, FFmpeg, Colab (CPU), Drive.",
-                desc_cn: "【持续更新 · 内部工作区】基于真人多角度底照生成锁定人脸与运镜的 AI 音乐 MV 流水线，搭配免费 CPU-only Colab 双母版脚本（一键直出 32s 卡点横屏 + 完整 16:9 / 9:16 零裁边母带）及中英泰三语社媒发布。已完成 9 首个人主题曲 + 1 首家庭日常 MV（HONG）。工具栈：Gemini、Veo、FFmpeg、Colab (CPU)、Drive。",
-                desc_th: "[กำลังดำเนินการ · เวิร์กสเปซภายใน] ไปป์ไลน์สร้าง MV เพลงด้วย AI จากภาพบุคคลหลายมุมมอง ล็อกใบหน้าและมุมกล้อง พร้อมสคริปต์ Colab (CPU) ฟรีสำหรับสร้างมาสเตอร์คู่ (32 วินาทีตัดต่อตามจังหวะ + 16:9 / 9:16 เต็มเพลง) สร้างแล้ว 9 เพลงเดี่ยว + 1 MV ครอบครัว (HONG) ด้วย Gemini, Veo, FFmpeg, Colab และ Drive",
+                desc_en: "[Active · Internal Workspace] An AI music video creation pipeline generating identity-consistent vocals and cinematic camera motion from multi-angle portrait photos, with trilingual (EN/CN/TH) social media publishing.",
+                desc_cn: "【持续更新 · 内部工作区】基于真人多角度底照的 AI 音乐 MV 创作流水线，实现锁定人脸与电影感运镜的演唱画面制作，并支持中英泰三语社媒发布。",
+                desc_th: "[กำลังดำเนินการ · เวิร์กสเปซภายใน] ไปป์ไลน์สร้าง MV เพลงด้วย AI จากภาพบุคคลหลายมุมมอง คงเอกลักษณ์ใบหน้าและการเคลื่อนไหวของกล้องอย่างเป็นธรรมชาติ พร้อมการเผยแพร่แบบ 3 ภาษา (อังกฤษ/จีน/ไทย)",
                 url: "#contact-card", is_local: true,
                 icon: "🎬", color: "#c026d3", bg: "#FDF4FF"
             },
@@ -1134,18 +1149,29 @@
 
         const grid = document.getElementById('projectGrid');
         const categoryTabs = document.getElementById('categoryTabs');
+        const allTabBtn = document.getElementById('allTabBtn');
+        const allCount = document.getElementById('allCount');
         const searchInput = document.getElementById('searchInput');
         const clearSearchBtn = document.getElementById('clearSearchBtn');
         const liveOnlyBtn = document.getElementById('liveOnlyBtn');
         const resultsMeta = document.getElementById('resultsMeta');
 
+        allTabBtn.addEventListener('click', () => {
+            if (currentCategory === 'all') return;
+            currentCategory = 'all';
+            history.replaceState(null, '', window.location.pathname + window.location.search);
+            renderCategoryTabs();
+            applyFilter();
+        });
+
         function renderCategoryTabs() {
+            allCount.textContent = projects.length;
+            allTabBtn.classList.toggle('active-all', currentCategory === 'all');
+
             categoryTabs.innerHTML = '';
-            categories.forEach(cat => {
-                const count = cat.id === 'all' 
-                    ? projects.length 
-                    : projects.filter(p => p.cat === cat.id).length;
-                
+            categories.filter(cat => cat.id !== 'all').forEach(cat => {
+                const count = projects.filter(p => p.cat === cat.id).length;
+
                 const btn = document.createElement('button');
                 btn.className = `tab-btn ${cat.id === currentCategory ? 'active' : ''}`;
                 btn.innerHTML = `
@@ -1160,11 +1186,7 @@
                 btn.addEventListener('click', () => {
                     if (currentCategory === cat.id) return;
                     currentCategory = cat.id;
-                    if (cat.id === 'all') {
-                        history.replaceState(null, '', window.location.pathname + window.location.search);
-                    } else {
-                        window.location.hash = cat.id;
-                    }
+                    window.location.hash = cat.id;
                     renderCategoryTabs();
                     applyFilter();
                 });

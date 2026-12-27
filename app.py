@@ -453,10 +453,10 @@ projects = [
     },
     {
         "cat": "culture", "t_en": "BOLAB Creator Hub", "t_cn": "BOLAB Creator Hub 创作者导航", "t_th": "ศูนย์รวมครีเอเตอร์ BOLAB Creator Hub",
-        "desc_en": "Independent knowledge directory and navigation hub for creators and video makers in Thailand. Curates top creators, visa insights, AI technology, food, travel, and cross-border opportunities.",
-        "desc_cn": "独立的在泰创作者与自媒体知识库导航中心（与 BOLAB 泰国早报各自独立）。收录优质博主、生活签证、AI 技术、美食旅游及跨境出海精选内容与合作对接。",
-        "desc_th": "ศูนย์รวมครีเอเตอร์และคลังความรู้อิสระสำหรับ YouTuber และ TikToker ในไทย (แยกจาก BOLAB ข่าวเช้าไทย) ครอบคลุมวีซ่า AI ท่องเที่ยว และโอกาสทางธุรกิจ",
-        "url": "#", "is_local": True,
+        "desc_en": "Independent knowledge directory and navigation hub for creators and video makers in Thailand (distinct from BOLAB Thailand Daily; shares the creator.bolab.online showcase page with promotion application email templates, no open auto-submission API).",
+        "desc_cn": "独立的在泰创作者与自媒体知识库导航中心（与 BOLAB 泰国早报各自独立；共用 creator.bolab.online 页面展示，提供推广申请邮件模板，不开放公开自动接口）。",
+        "desc_th": "ศูนย์รวมครีเอเตอร์และคลังความรู้อิสระสำหรับ YouTuber และ TikToker ในไทย (แยกจาก BOLAB ข่าวเช้าไทย ใช้หน้าแสดงผล creator.bolab.online ร่วมกัน พร้อมเทมเพลตอีเมลสมัครโปรโมต ไม่มี API สาธารณะอัตโนมัติ)",
+        "url": "https://creator.bolab.online", "is_local": False,
         "icon": "🎥", "color": "#d4af37", "bg": "#FBF8EC"
     },
     {

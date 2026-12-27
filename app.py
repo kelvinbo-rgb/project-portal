@@ -348,11 +348,11 @@ projects = [
         "icon": "🏆", "color": "#b8860b", "bg": "#FDF8EC"
     },
     {
-        "cat": "ai_edu", "t_en": "TalkMate", "t_cn": "智能外语对话", "t_th": "TalkMate (ทอล์คเมท)",
-        "desc_en": "AI-powered language learning platform. Practice Thai, Chinese, and English with an AI tutor. Connect with language exchange partners.",
-        "desc_cn": "基于 AI 的外语学习平台：与 AI 导师练习泰语、汉语和英语。支持真人老师对接与语伴交流，即时沉浸式练习。",
-        "desc_th": "แพลตฟอร์มเรียนภาษาด้วย AI ฝึกภาษาไทย จีน และอังกฤษกับติวเตอร์อัจฉริยะ พร้อมระบบจับคู่แลกเปลี่ยนภาษาแบบเรียลไทม์",
-        "url": "https://talkmate.bolab.online",
+        "cat": "ai_edu", "t_en": "TalkMate (Prototype)", "t_cn": "智能外语对话 (原型半成品)", "t_th": "TalkMate (ต้นแบบ)",
+        "desc_en": "[Prototype · Paused] AI-powered language learning concept for practicing Thai, Chinese, and English with an AI tutor. Kept as a marker for future development.",
+        "desc_cn": "【原型半成品 · 暂存待续】基于 AI 的泰/中/英外语对话学习平台原型，当前保留作记号，后续有需求再继续完善。",
+        "desc_th": "[ต้นแบบ · พักการพัฒนา] แพลตฟอร์มฝึกภาษาไทย จีน และอังกฤษด้วย AI เก็บไว้เป็นหมุดหมายสำหรับพัฒนาต่อในอนาคต",
+        "url": "#", "is_local": True,
         "icon": "🗣️", "color": "#6c5ce7", "bg": "#F5F3FF"
     },
     {
@@ -389,10 +389,10 @@ projects = [
     },
     {
         "cat": "business", "t_en": "AI Store Manager", "t_cn": "AI 连锁店长 (KDS)", "t_th": "ผู้จัดการร้าน AI",
-        "desc_en": "Independent AI shop manager with KDS tablet UI, AI polish & finance stats.",
-        "desc_cn": "独立的 AI 门店管理助手：KDS 看板、AI 润色指令、实时 50/50 营收核算。",
-        "desc_th": "ระบบจัดการร้านค้า AI อัจฉริยะ พร้อมหน้าจอ KDS, การขัดเกลาคำสั่ง และสรุปรายได้",
-        "url": "https://manager.bolab.online",
+        "desc_en": "Production-ready AI shop manager with KDS tablet UI, AI polish, and real-time revenue stats, designed to pair with the QR Menu ordering system. [Showcase Only]",
+        "desc_cn": "已开发完毕可实用的 AI 门店管理助手（KDS 平板看板、AI 指令润色、实时营收核算），与 QR Menu 扫码点单系统配套联用。目前仅作展示，启用后再开放入口。",
+        "desc_th": "ระบบจัดการร้านค้า AI ที่พัฒนาพร้อมใช้งานจริง (หน้าจอ KDS, สรุปรายได้) ออกแบบเพื่อใช้คู่กับระบบสั่งอาหาร QR Menu [แสดงตัวอย่างเท่านั้น]",
+        "url": "#", "is_local": True,
         "icon": "👨‍🍳", "color": "#6c5ce7", "bg": "#F5F3FF"
     },
     {
@@ -405,17 +405,17 @@ projects = [
     },
     {
         "cat": "business", "t_en": "BOLAB Ledger", "t_cn": "BOLAB 智能账本", "t_th": "สมุดบัญชีอัจฉริยะ BOLAB",
-        "desc_en": "Smart, lightweight, multi-dimensional web accounting platform. Features personal, shop, and shared modes, multi-currency support (THB, CNY, USD), Chart.js analytics, and Firebase cloud sync.",
-        "desc_cn": "高效美观的多维度多币种记账平台。支持个人账本、实用小店与共享模式，提供 THB/CNY/USD 汇率核算、Chart.js 可视化报表与 Firebase 云端同步。",
-        "desc_th": "แพลตฟอร์มบันทึกรายรับ-รายจ่ายอัจฉริยะแบบมิติหลากหลาย รองรับโหมดส่วนตัว ร้านค้า และโหมดแบ่งปัน (Shared) พร้อมคำนวณหลายสกุลเงิน (THB, CNY, USD) และกราฟวิเคราะห์ Chart.js",
-        "url": "#", "is_local": True,
+        "desc_en": "Smart, lightweight, multi-dimensional web accounting platform (Thai default, EN/CN supported). Features personal, shop, and shared modes, multi-currency (THB, CNY, USD), Chart.js analytics, and standalone local mode with JSON/CSV import & backup.",
+        "desc_cn": "高效美观的多维度多币种记账平台（默认泰语，支持中英切换）。提供个人账本、实用小店与共享模式，支持 THB/CNY/USD 汇率核算、Chart.js 可视化报表及独立本地 JSON/CSV 导入导出备份。",
+        "desc_th": "แพลตฟอร์มบันทึกรายรับ-รายจ่ายอัจฉริยะ (ค่าเริ่มต้นภาษาไทย รองรับอังกฤษ/จีน) โหมดส่วนตัว ร้านค้า และโหมดแชร์ รองรับ THB/CNY/USD กราฟ Chart.js พร้อมนำเข้าและสำรองข้อมูล JSON/CSV",
+        "url": "https://ledger.bolab.online", "is_local": False,
         "icon": "📒", "color": "#00b894", "bg": "#E8F8F5"
     },
     {
-        "cat": "business", "t_en": "BOLAB CRM (In Dev)", "t_cn": "BOLAB CRM 客户档案 (开发中)", "t_th": "ระบบจัดการลูกค้า BOLAB CRM (กำลังพัฒนา)",
-        "desc_en": "[In Development] Trilingual (ZH/EN/TH) client dossier & business interaction CRM for cross-border enterprises in Thailand. Features instant multilingual search, business timeline, and multi-tenant isolation.",
-        "desc_cn": "【开发中】专为泰国及中泰跨境出海企业打造的中英泰三语客户档案与业务管理系统。支持三语姓名秒搜、全周期业务往来时间轴与多租户数据隔离。",
-        "desc_th": "[กำลังพัฒนา] ระบบจัดการฐานข้อมูลลูกค้าและประวัติการติดต่อ 3 ภาษา (ไทย/จีน/อังกฤษ) สำหรับธุรกิจในไทย รองรับการค้นหาอัจฉริยะและไทม์ไลน์ประวัติธุรกรรม",
+        "cat": "business", "t_en": "BOLAB CRM", "t_cn": "BOLAB CRM 客户档案", "t_th": "ระบบจัดการลูกค้า BOLAB CRM",
+        "desc_en": "Production-ready trilingual (ZH/EN/TH) client dossier & business interaction CRM for cross-border enterprises in Thailand. Features instant multilingual search, phone last-4 lookup, PromptPay QR, business timeline ledger, multi-tenant isolation, and offline PWA.",
+        "desc_cn": "专为泰国及中泰跨境出海企业打造的实用中英泰三语客户档案与业务管理系统。支持三语姓名与手机后四位秒搜、PromptPay 收款码、全周期往来时间轴、多租户数据隔离及离线 PWA。",
+        "desc_th": "ระบบจัดการฐานข้อมูลลูกค้าและประวัติธุรกิจ 3 ภาษา (ไทย/จีน/อังกฤษ) พร้อมใช้งานจริง รองรับค้นหาด่วน ค้นหาด้วยเลขท้ายเบอร์โทร PromptPay QR ไทม์ไลน์ธุรกิจ และใช้งานแบบ PWA",
         "url": "#", "is_local": True,
         "icon": "📇", "color": "#4834d4", "bg": "#F0EEFA"
     },
@@ -436,28 +436,36 @@ projects = [
         "icon": "🛒", "color": "#ff7675", "bg": "#FDEDEC"
     },
     {
-        "cat": "life", "t_en": "BOLAB Compare", "t_cn": "BOLAB Compare 泰国电商比价", "t_th": "ผู้ช่วยเปรียบเทียบราคา BOLAB Compare",
-        "desc_en": "Smart price comparison assistant for Thailand e-commerce. Aggregates Shopee, Lazada, TikTok Shop, and local merchants with instant lowest price tracking and coupon alerts.",
-        "desc_cn": "泰国三大电商智能比价助手。一键聚合 Shopee、Lazada、TikTok Shop 及本地卖家商品，实时全网抓取最低价、领券提醒与价格走势。",
-        "desc_th": "เครื่องมือเปรียบเทียบราคาสินค้าบน Shopee, Lazada และ TikTok Shop ในไทย ค้นหาราคาที่ถูกที่สุดพร้อมติดตามคูปองส่วนลดแบบเรียลไทม์",
-        "url": "#", "is_local": True,
+        "cat": "life", "t_en": "BOLAB Compare", "t_cn": "BOLAB Compare 泰国电商比价指南", "t_th": "ผู้ช่วยเปรียบเทียบราคา BOLAB Compare",
+        "desc_en": "Honest dual-mode Thailand e-commerce shopping guide for Shopee, Lazada, and TikTok Shop. Offers curated 3-tier market budget anchors with buying tips, plus direct cross-platform keyword search—no fabricated live quotes. Trilingual (TH/ZH/EN).",
+        "desc_cn": "面向泰国 Shopee、Lazada 与 TikTok Shop 的诚实双模式比价与购物指南。精选好物提供三档市场预算参考与选购要点，并支持跨平台一键直搜（绝不伪造实时报价），支持泰/中/英三语。",
+        "desc_th": "คู่มือเปรียบเทียบราคาสินค้าแบบโปร่งใสสำหรับ Shopee, Lazada และ TikTok Shop ในไทย แสดงช่วงงบประมาณ 3 ระดับพร้อมคำแนะนำในการเลือกซื้อ และลิงก์ค้นหาข้ามแพลตฟอร์มโดยตรง (รองรับไทย/จีน/อังกฤษ)",
+        "url": "https://price.bolab.online", "is_local": False,
         "icon": "🏷️", "color": "#e17055", "bg": "#FDF3F0"
     },
     {
         "cat": "life", "t_en": "BOLAB Parcel", "t_cn": "BOLAB Parcel 泰国快递智能查询", "t_th": "ศูนย์รวมเช็คพัสดุไทย BOLAB Parcel",
-        "desc_en": "Smart Thai parcel tracking hub covering 11 major couriers (Flash, EMS, KEX, J&T, SPX, LEX, etc.) with phone-bound auto lookup, smart tracking number detection, and barcode scanning.",
-        "desc_cn": "泰国快递智能查询与包裹中心。覆盖 Flash、EMS、KEX、J&T、SPX、LEX 等 11 大主流快递，支持手机号免输一键查件、智能单号自动识别与面单扫码。",
-        "desc_th": "ศูนย์รวมเช็คพัสดุด่วนครอบคลุม 11 ขนส่งชั้นนำในไทย (Flash, EMS, KEX, J&T, SPX ฯลฯ) ตรวจจับเลขอัตโนมัติและค้นหาพัสดุจากเบอร์โทรศัพท์ที่ผูกไว้",
+        "desc_en": "Smart Thai parcel tracking hub covering 11 major couriers (Flash, EMS, KEX, J&T, SPX, LEX, etc.) with phone-bound auto lookup, smart tracking number detection, and barcode scanning. Currently integrated inside the private portal pending standalone rollout.",
+        "desc_cn": "泰国快递智能查询与包裹中心。覆盖 Flash、EMS、KEX、J&T、SPX、LEX 等 11 大主流快递，支持手机号免输一键查件、智能单号自动识别与面单扫码。目前整合在内部 Portal 中，待后续独立改造启用。",
+        "desc_th": "ศูนย์รวมเช็คพัสดุด่วนครอบคลุม 11 ขนส่งชั้นนำในไทย (Flash, EMS, KEX, J&T, SPX ฯลฯ) ตรวจจับเลขอัตโนมัติและค้นหาพัสดุจากเบอร์โทรศัพท์ ปัจจุบันรวมอยู่ใน Portal ภายใน รอเปิดใช้งานแยกภายหลัง",
         "url": "#", "is_local": True,
         "icon": "📦", "color": "#00cec9", "bg": "#EBFBFB"
     },
     {
         "cat": "culture", "t_en": "BOLAB Creator Hub", "t_cn": "BOLAB Creator Hub 创作者导航", "t_th": "ศูนย์รวมครีเอเตอร์ BOLAB Creator Hub",
-        "desc_en": "Knowledge directory and navigation hub for creators and video makers in Thailand. Curates top creators, visa insights, AI technology, food, travel, and cross-border opportunities.",
-        "desc_cn": "专为在泰创作者与自媒体打造的知识库与导航中心。收录优质博主、生活签证、AI 技术、美食旅游及跨境出海精选内容与合作对接。",
-        "desc_th": "ศูนย์รวมครีเอเตอร์และคลังความรู้สำหรับ YouTuber, TikToker ในไทย ครอบคลุมการใช้ชีวิต วีซ่า เทคโนโลยี AI ท่องเที่ยว และโอกาสทางธุรกิจ",
+        "desc_en": "Independent knowledge directory and navigation hub for creators and video makers in Thailand. Curates top creators, visa insights, AI technology, food, travel, and cross-border opportunities.",
+        "desc_cn": "独立的在泰创作者与自媒体知识库导航中心（与 BOLAB 泰国早报各自独立）。收录优质博主、生活签证、AI 技术、美食旅游及跨境出海精选内容与合作对接。",
+        "desc_th": "ศูนย์รวมครีเอเตอร์และคลังความรู้อิสระสำหรับ YouTuber และ TikToker ในไทย (แยกจาก BOLAB ข่าวเช้าไทย) ครอบคลุมวีซ่า AI ท่องเที่ยว และโอกาสทางธุรกิจ",
         "url": "#", "is_local": True,
         "icon": "🎥", "color": "#d4af37", "bg": "#FBF8EC"
+    },
+    {
+        "cat": "culture", "t_en": "BOLAB Thailand Daily", "t_cn": "BOLAB 泰国早报 (th-daily-video)", "t_th": "BOLAB ข่าวเช้าไทย",
+        "desc_en": "Daily 1-minute practical brief for Thailand & Hua Hin covering visas, daily living, transit, and local updates across YouTube Shorts, Facebook, Instagram, TikTok, and Telegram in English, Thai, and Chinese.",
+        "desc_cn": "全泰及华欣生活圈每日 1 分钟实用早报（项目名：th-daily-video），涵盖签证、民生、交通与本地动态，在 YouTube、Facebook、Instagram、TikTok 与 Telegram 矩阵按英/泰/中三语发布。",
+        "desc_th": "สรุปข่าวเช้า 1 นาทีที่ใช้ได้จริงทั่วไทยและหัวหิน (โปรเจกต์ th-daily-video) ครอบคลุมวีซ่า ชีวิตประจำวัน การเดินทาง และอัปเดตท้องถิ่น เผยแพร่ผ่าน YouTube, Facebook, Instagram, TikTok และ Telegram ทั้งไทย/อังกฤษ/จีน",
+        "url": "https://creator.bolab.online", "is_local": False,
+        "icon": "📰", "color": "#e67e22", "bg": "#FEF6EE"
     },
     {
         "cat": "culture", "t_en": "Zhou Yong Poetry Anthology", "t_cn": "一个人的诗经 · 周庸诗集", "t_th": "บทกวีคลาสสิก โจวยง (Zhou Yong Poetry)",
@@ -526,9 +534,9 @@ projects = [
     },
     {
         "cat": "life", "t_en": "Visa Butler", "t_cn": "智能签证管家", "t_th": "ผู้ช่วยขอวีซ่าอัจฉริยะ",
-        "desc_en": "Smart alerts for Passport expiry, Visa renewals, and 90-day reporting.",
-        "desc_cn": "签证与护照管家：提供护照过期、签证续签及 90 天报到自动预警提醒。",
-        "desc_th": "ระบบแจ้งเตือนอัจฉริยะสำหรับพาสปอร์ต, ต่ออายุวีซ่า และรายงานตัว 90 วัน",
+        "desc_en": "Global visa & document manager (v12.0) with standalone PIN auth, private photo archive, custom documents, Google Docs auto-sync, 5-language UI (EN/ZH/DE/RU/JP), and Telegram alerts for passport expiry, visa renewals, and 90-day reporting.",
+        "desc_cn": "全球签证与证件管家（v12.0）：支持独立 PIN 登录、私有加密照片归档、自定义证件管理、Google Docs 自动同步、5 语种切换（英/中/德/俄/日），以及护照过期、签证续签与 90 天报到 Telegram 预警。",
+        "desc_th": "ผู้ช่วยจัดการวีซ่าและเอกสารเดินทางระดับโลก (v12.0) เข้าสู่ระบบด้วย PIN แยกอิสระ คลังภาพเอกสารส่วนตัว ซิงค์ Google Docs อัตโนมัติ รองรับ 5 ภาษา พร้อมแจ้งเตือนพาสปอร์ต วีซ่า และรายงานตัว 90 วันผ่าน Telegram",
         "url": "https://visa.bolab.online",
         "icon": "🛂", "color": "#8e44ad", "bg": "#F5EEF8"
     },
@@ -542,10 +550,10 @@ projects = [
     },
     {
         "cat": "ai_edu", "t_en": "Amulet Monitor Pro", "t_cn": "佛牌监控 (AI 专业版)", "t_th": "Amulet Monitor Pro (AI)",
-        "desc_en": "Advanced AI tracking with Gemini Pro. Professional dashboard & Telegram alerts.",
-        "desc_cn": "基于 Gemini Pro AI 的专业佛牌监控系统。提供个人专属面板与实时推送。",
-        "desc_th": "ระบบติดตามพระเครื่องอัจฉริยะด้วย AI Gemini Pro พร้อมแดชบอร์ดส่วนตัวและแจ้งเตือนผ่าน Telegram",
-        "url": "http://amulet.bolab.online/",
+        "desc_en": "Advanced AI tracking with Gemini Pro, personal dashboard, and Telegram alerts. [Private Only]",
+        "desc_cn": "基于 Gemini Pro AI 的专业佛牌监控系统，提供专属面板与实时推送。【私有运行，暂不对外开放链接】",
+        "desc_th": "ระบบติดตามพระเครื่องอัจฉริยะด้วย AI Gemini Pro พร้อมแดชบอร์ดส่วนตัวและแจ้งเตือนผ่าน Telegram [สำหรับใช้งานส่วนตัวเท่านั้น]",
+        "url": "#", "is_local": True,
         "icon": "🛡️", "color": "#d35400", "bg": "#FDF2E9"
     },
     {

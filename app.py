@@ -452,6 +452,14 @@ projects = [
         "icon": "📦", "color": "#00cec9", "bg": "#EBFBFB"
     },
     {
+        "cat": "life", "t_en": "My Social QR Cards", "t_cn": "社交二维码名片墙", "t_th": "การ์ด QR โซเชียลส่วนตัว",
+        "desc_en": "Lightweight standalone single-HTML social QR card wall (also integrated inside BOLAB CRM). Supports multi-platform QR cards, fullscreen zoom with 180° flip for face-to-face scanning, wake-lock, dark/light themes, PNG card export/share, and 1-click self-contained HTML export or blank template.",
+        "desc_cn": "轻量级独立单页社交二维码名片墙小工具（既可独立离线使用，也已整合进 BOLAB CRM）。支持多平台二维码集中管理、全屏放大与 180° 翻转方便面对面扫码、屏幕常亮、明暗主题切换、名片 PNG 保存分享，以及一键导出独立 HTML 与空白模板。",
+        "desc_th": "เครื่องมือรวมการ์ด QR โซเชียลแบบไฟล์ HTML เดี่ยว (ใช้งานแยกแบบออฟไลน์ได้ และรวมอยู่ใน BOLAB CRM) รองรับขยายเต็มจอพร้อมพลิก 180° สำหรับสแกนต่อหน้า เปิดหน้าจอค้างไว้ สลับธีมมืด/สว่าง บันทึกแชร์ภาพ PNG และส่งออกไฟล์ HTML หรือเทมเพลตเปล่าได้ในคลิกเดียว",
+        "url": "#", "is_local": True,
+        "icon": "🪪", "color": "#0d9488", "bg": "#F0FDFA"
+    },
+    {
         "cat": "culture", "t_en": "BOLAB Creator Hub", "t_cn": "BOLAB Creator Hub 创作者导航", "t_th": "ศูนย์รวมครีเอเตอร์ BOLAB Creator Hub",
         "desc_en": "Independent knowledge directory and navigation hub for creators and video makers in Thailand (distinct from BOLAB Thailand Daily; shares the creator.bolab.online showcase page with promotion application email templates, no open auto-submission API).",
         "desc_cn": "独立的在泰创作者与自媒体知识库导航中心（与 BOLAB 泰国早报各自独立；共用 creator.bolab.online 页面展示，提供推广申请邮件模板，不开放公开自动接口）。",
